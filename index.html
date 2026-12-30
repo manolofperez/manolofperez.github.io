@@ -3,12 +3,36 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Perez Lab</title>
-<meta name="description" content="Perez Lab at the Real Jardín Botánico (RJB–CSIC), Madrid. Deep learning, Bayesian inference and population genomics for phylogenetics, phylogeography and biodiversity.">
+<title>Computational Evolutionary Dynamics group · Perez Lab · RJB-CSIC Madrid</title>
+<meta name="description" content="Computational Evolutionary Dynamics group at the Real Jardín Botánico (RJB–CSIC), Madrid. Simulation-based inference, Bayesian statistics and deep learning for population genomics, phylogeography, diversification and phylodynamics.">
 <link rel="icon" href="favicon.ico">
+<link rel="canonical" href="https://manolofperez.github.io/">
+<meta name="robots" content="index,follow">
+<meta name="author" content="Manolo Fernandez Perez">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Computational Evolutionary Dynamics group">
+<meta property="og:title" content="Computational Evolutionary Dynamics group · Perez Lab · RJB-CSIC">
+<meta property="og:description" content="Evolutionary biology across scales, answered with computation: population genomics, phylogeography, diversification and phylodynamics with simulation-based inference and deep learning. Real Jardín Botánico (CSIC), Madrid.">
+<meta property="og:url" content="https://manolofperez.github.io/">
+<meta property="og:image" content="https://manolofperez.github.io/images/rjb.jpg">
+<meta property="og:image:alt" content="The Pabellón Villanueva of the Real Jardín Botánico in Madrid">
+<meta property="og:locale" content="en_GB">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Computational Evolutionary Dynamics group · Perez Lab">
+<meta name="twitter:description" content="Simulation-based inference and deep learning for population genomics, phylogeography, diversification and phylodynamics. RJB-CSIC, Madrid.">
+<meta name="twitter:image" content="https://manolofperez.github.io/images/rjb.jpg">
+<meta name="theme-color" content="#ECEEE5">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+ {"@type":"ResearchOrganization","@id":"https://manolofperez.github.io/#group","name":"Computational Evolutionary Dynamics group","alternateName":"Perez Lab","url":"https://manolofperez.github.io/","logo":"https://manolofperez.github.io/images/rjb.jpg","description":"Research group at the Real Jardín Botánico (CSIC) developing simulation-based inference and deep learning methods for population genomics, phylogeography, diversification and phylodynamics.","parentOrganization":{"@type":"Organization","name":"Real Jardín Botánico, CSIC","url":"https://rjb.csic.es/"},"address":{"@type":"PostalAddress","streetAddress":"Plaza de Murillo 2","postalCode":"28014","addressLocality":"Madrid","addressCountry":"ES"},"email":"manolofernandez@rjb.csic.es","founder":{"@id":"https://manolofperez.github.io/#manolo"},"knowsAbout":["evolutionary biology","phylogeography","population genomics","species delimitation","diversification","phylodynamics","deep learning","Approximate Bayesian Computation","climate-informed spatial genetic models"]},
+ {"@type":"Person","@id":"https://manolofperez.github.io/#manolo","name":"Manolo Fernandez Perez","alternateName":"Manolo F. Perez","jobTitle":"Principal Investigator","worksFor":{"@id":"https://manolofperez.github.io/#group"},"affiliation":{"@type":"Organization","name":"Real Jardín Botánico, CSIC"},"email":"manolofernandez@rjb.csic.es","image":"https://manolofperez.github.io/images/manolo.jpg","url":"https://manolofperez.github.io/#people","sameAs":["https://orcid.org/0000-0002-4642-7793","https://scholar.google.com/citations?user=b0vBInIAAAAJ","https://github.com/manolofperez","https://www.researchgate.net/profile/Manolo_Perez3","http://lattes.cnpq.br/0179487334009838","https://rjb.csic.es/personal-cientifico/manolo-fernandez-perez/"]},
+ {"@type":"WebSite","url":"https://manolofperez.github.io/","name":"Computational Evolutionary Dynamics group","publisher":{"@id":"https://manolofperez.github.io/#group"},"inLanguage":"en"}
+]}
+</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,300..700,0..100;1,9..144,300..700,0..100&family=Newsreader:ital,opsz,wght@0,6..72,300..600;1,6..72,300..600&family=IBM+Plex+Mono:ital,wght@0,400;0,500;1,400&display=swap">
+<script type="text/javascript" src="https://d1bxh8uas1mnw7.cloudfront.net/assets/embed.js" async></script>
 <style>
 /* ---------------------------------------------------------------
    Layout concept: a herbarium sheet. A narrow mounted "label" rail on
@@ -91,7 +115,7 @@ em.sp{font-style:italic}
   display:flex;flex-direction:column;justify-content:space-between;
   padding:1.6rem 1.2rem 1.4rem;overflow:hidden;
 }
-.rail .brand{font-family:var(--f-display);font-size:1.3rem;letter-spacing:-.01em}
+.rail .brand{font-family:var(--f-display);font-size:1.25rem;line-height:1.08;letter-spacing:-.01em;display:block}
 .rail .brand small{display:block;font-family:var(--f-mono);font-size:.68rem;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-2);margin-top:.35rem}
 .rail nav{display:flex;flex-direction:column;gap:.55rem;margin-top:2.6rem}
 .rail nav a{font-family:var(--f-mono);font-size:.78rem;letter-spacing:.06em;text-decoration:none;color:var(--ink-2);display:flex;gap:.6rem;align-items:baseline;transition:color .2s}
@@ -132,11 +156,12 @@ section{position:relative;padding-block:5.5rem 1rem;border-top:1px solid var(--r
   font-variation-settings:"SOFT" 60,"opsz" 144,"wght" 380;
   margin-top:1.2rem;
 }
-.hero h1 .l2{display:block;padding-left:.6em;font-style:italic;font-weight:300;font-variation-settings:"SOFT" 100,"opsz" 144,"wght" 300}
+.hero h1.labname{font-size:clamp(2.6rem,6.2vw,5.6rem)}
+.hero h1 .l2{display:block;padding-left:.45em;font-style:italic;font-weight:300;font-variation-settings:"SOFT" 100,"opsz" 144,"wght" 300}
 .hero h1 .l3{display:block;padding-left:.25em}
 .hero .kicker{display:flex;gap:1.2rem;flex-wrap:wrap;align-items:center;margin-top:.4rem}
 .hero .kicker .dot{width:.5rem;height:.5rem;border-radius:50%;background:var(--accent);display:inline-block}
-.hero .thesis{max-width:var(--measure);font-size:clamp(1.15rem,1.6vw,1.4rem);line-height:1.45;margin-top:2rem;font-family:var(--f-display);font-weight:300;font-variation-settings:"SOFT" 30,"opsz" 24}
+.hero .thesis{max-width:var(--measure);font-size:clamp(1.35rem,2.1vw,1.9rem);line-height:1.4;margin-top:2.2rem;font-family:var(--f-display);font-weight:300;font-variation-settings:"SOFT" 30,"opsz" 24}
 .hero .thesis strong{font-weight:500;color:var(--accent)}
 .hero .cta{display:flex;gap:1.4rem;flex-wrap:wrap;margin-top:2rem;align-items:center}
 .btn{font-family:var(--f-mono);font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;text-decoration:none;border:1px solid var(--ink);padding:.7rem 1.1rem;border-radius:999px;display:inline-flex;gap:.6rem;align-items:center;transition:background .2s,color .2s}
@@ -153,17 +178,6 @@ section{position:relative;padding-block:5.5rem 1rem;border-top:1px solid var(--r
 .photo.missing .ph{display:grid}
 .photo::before{content:"";position:absolute;left:1.4rem;top:-.55rem;width:4.4rem;height:1rem;background:var(--tape);transform:rotate(-5deg);z-index:2}
 .photo figcaption{font-family:var(--f-mono);font-size:.66rem;letter-spacing:.1em;color:var(--ink-2);margin-top:.7rem;text-transform:uppercase}
-.label{
-  position:absolute;right:-.4rem;bottom:3.2rem;width:min(18rem,80%);
-  background:var(--paper-2);border:1px solid var(--rule);padding:1rem 1.1rem 1.05rem;
-  transform:rotate(-1.6deg);box-shadow:var(--shadow);
-  font-family:var(--f-mono);font-size:.72rem;line-height:1.7;letter-spacing:.03em;
-}
-.label::before{content:"";position:absolute;left:30%;top:-.55rem;width:4.4rem;height:1rem;background:var(--tape);transform:rotate(-4deg)}
-.label dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:0 .8rem}
-.label dt{color:var(--ink-2)}
-.label dd{margin:0}
-.label .stamp{position:absolute;right:.8rem;bottom:.7rem;font-family:var(--f-display);font-style:italic;color:var(--ochre);border:1.5px solid var(--ochre);border-radius:50%;width:3.1rem;height:3.1rem;display:grid;place-items:center;font-size:.6rem;letter-spacing:.06em;transform:rotate(9deg);opacity:.85}
 @media (max-width:1100px){.specimen{max-width:34rem}}
 
 /* ---------- about ---------- */
@@ -182,15 +196,6 @@ section{position:relative;padding-block:5.5rem 1rem;border-top:1px solid var(--r
 .facts b{font-weight:500;color:var(--ink)}
 
 /* ---------- research lines ---------- */
-.lines{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2.2rem 3.4rem}
-.lines article:nth-child(even){margin-top:3.2rem}
-@media (max-width:860px){.lines{grid-template-columns:1fr;gap:2.4rem}.lines article:nth-child(even){margin-top:0}}
-.lines article{position:relative;padding-top:1rem;border-top:1px solid var(--ink);max-width:36rem}
-.lines .taxa{font-family:var(--f-display);font-style:italic;font-size:.95rem;color:var(--moss);margin-bottom:.9rem}
-.lines h3{font-size:1.7rem;letter-spacing:-.01em;font-variation-settings:"SOFT" 50,"opsz" 48;margin-bottom:.8rem}
-.lines p{color:var(--ink-2);font-size:1.02rem}
-.lines .glyph{position:absolute;right:0;top:1rem;width:2.6rem;height:2.6rem;color:var(--accent);opacity:.9}
-.lines .glyph svg{width:100%;height:100%;fill:none;stroke:currentColor;stroke-width:1.3;stroke-linecap:round}
 
 /* ---------- tools ---------- */
 .tools{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:2.5rem 3rem;align-items:start}
@@ -201,14 +206,6 @@ section{position:relative;padding-block:5.5rem 1rem;border-top:1px solid var(--r
 .toollist .name{font-family:var(--f-mono);font-size:.92rem;font-weight:500}
 .toollist .desc{color:var(--ink-2);font-size:.98rem;margin-top:.15rem}
 .toollist .arrow{font-family:var(--f-mono);color:var(--accent);font-size:1rem}
-.term{
-  background:var(--ink);color:var(--paper);border-radius:4px;padding:1.2rem 1.3rem;font-family:var(--f-mono);font-size:.74rem;line-height:1.75;letter-spacing:.02em;
-  box-shadow:var(--shadow);transform:rotate(.6deg);overflow-x:auto;
-}
-.term .c{opacity:.5}.term .k{color:var(--ochre)}.term .a{color:#F0A2B6}
-.term .cursor{display:inline-block;width:.55em;height:1em;background:var(--paper);vertical-align:-.15em;animation:blink 1.1s steps(1) infinite}
-@keyframes blink{50%{opacity:0}}
-@media (prefers-reduced-motion:reduce){.term .cursor{animation:none}}
 
 /* ---------- publications ---------- */
 .pubtop{display:flex;flex-wrap:wrap;gap:1rem 2rem;align-items:end;justify-content:flex-start;margin-bottom:1.6rem}
@@ -219,7 +216,7 @@ section{position:relative;padding-block:5.5rem 1rem;border-top:1px solid var(--r
 .chip:hover{border-color:var(--ink);color:var(--ink)}
 .chip[aria-pressed="true"]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
 .pubs{list-style:none;margin:0;padding:0;border-top:1px solid var(--ink)}
-.pub{display:grid;grid-template-columns:4.2rem minmax(0,1fr);gap:.6rem 1.4rem;padding:1.1rem 0;border-bottom:1px solid var(--rule);align-items:start}
+.pub{display:grid;grid-template-columns:4.2rem minmax(0,1fr) auto;gap:.6rem 1.4rem;padding:1.1rem 0;border-bottom:1px solid var(--rule);align-items:start}
 .pub .yr{font-family:var(--f-mono);font-size:.78rem;color:var(--ink-2);padding-top:.35rem;font-variant-numeric:tabular-nums}
 .pub .yr.new{color:var(--accent)}
 .pub h3{font-family:var(--f-body);font-weight:500;font-size:1.12rem;line-height:1.35;letter-spacing:0}
@@ -232,15 +229,9 @@ section{position:relative;padding-block:5.5rem 1rem;border-top:1px solid var(--r
 .pub .lead{font-family:var(--f-mono);font-size:.62rem;letter-spacing:.1em;text-transform:uppercase;color:var(--accent);margin-left:.5rem}
 .pubs.collapsed .pub.extra{display:none}
 .more{margin-top:1.4rem;display:flex;gap:1.2rem;align-items:center;flex-wrap:wrap}
-@media (max-width:600px){.pub{grid-template-columns:1fr;gap:.2rem}}
+@media (max-width:600px){.pub{grid-template-columns:1fr auto;gap:.2rem .8rem}.pub .yr{grid-column:1/-1}}
 
 /* ---------- teaching ---------- */
-.teach{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.8rem 2.6rem;max-width:60rem}
-@media (max-width:700px){.teach{grid-template-columns:1fr}}
-.teach article{border-top:1px solid var(--rule);padding-top:.9rem}
-.teach .when{font-family:var(--f-mono);font-size:.72rem;letter-spacing:.1em;color:var(--accent)}
-.teach h3{font-size:1.25rem;margin:.4rem 0 .5rem;font-variation-settings:"SOFT" 40,"opsz" 36}
-.teach p{color:var(--ink-2);font-size:.98rem}
 
 /* ---------- trajectory ---------- */
 .route{position:relative;display:grid;gap:0;max-width:46rem;margin-left:auto}
@@ -272,7 +263,7 @@ section{position:relative;padding-block:5.5rem 1rem;border-top:1px solid var(--r
 .findus{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);gap:2.5rem 3rem;align-items:start;margin-top:3.5rem;padding-top:3rem;border-top:1px dashed var(--rule)}
 @media (max-width:960px){.findus{grid-template-columns:1fr}}
 .gate{margin:0;position:relative;transform:rotate(-.7deg);max-width:26rem}
-#contact .sec-head{align-items:start}
+#contact .sec-head{align-items:end}
 .contact-intro{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:1.5rem 2.5rem;align-items:start}
 @media (max-width:700px){.contact-intro{grid-template-columns:1fr}}
 .map-note{color:var(--ink-2);font-size:.98rem;max-width:26rem;margin-bottom:1.3rem}
@@ -335,6 +326,97 @@ footer{padding-top:3rem;margin-top:5rem;border-top:1px solid var(--rule);display
 .back{margin-top:2.6rem;font-family:var(--f-mono);font-size:.78rem;letter-spacing:.06em}
 .back a{text-decoration:none;color:var(--ink-2)}.back a:hover{color:var(--accent)}
 #view-people .about{align-items:start}
+
+/* ---------- figures ---------- */
+.fig{display:block;width:100%;height:auto;color:var(--ink);max-width:100%}
+.fig .f-acc{fill:var(--accent)}.fig .f-moss{fill:var(--moss)}.fig .f-paper{fill:var(--paper)}.fig .f-ink{fill:var(--ink)}
+.fig .s-acc{stroke:var(--accent)}.fig .s-rule{stroke:var(--rule)}
+.fig .t-mono{font-family:var(--f-mono);font-size:8.5px;letter-spacing:.06em;fill:var(--ink-2)}
+.figcard{margin:0;background:var(--paper-2);border:1px solid var(--rule);padding:1rem 1rem .9rem;box-shadow:var(--shadow);transform:rotate(-.6deg);position:relative;max-width:30rem}
+.figcard::before{content:"";position:absolute;left:38%;top:-.55rem;width:4.4rem;height:1rem;background:var(--tape);transform:rotate(-3deg)}
+.figcard figcaption{font-family:var(--f-mono);font-size:.68rem;letter-spacing:.04em;line-height:1.55;color:var(--ink-2);margin-top:.7rem}
+.figcard .fig.wide{aspect-ratio:450/160}
+.tools .figcard{max-width:none;transform:rotate(.5deg)}
+
+/* ---------- image figure slots ---------- */
+.figbox img,.figcard>img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;max-width:100%}
+.figcard>img{aspect-ratio:auto}
+.figbox .ph,.figcard .ph{display:none;aspect-ratio:4/3;border:1px dashed var(--rule);padding:.8rem;place-content:start;font-family:var(--f-mono);font-size:.7rem;letter-spacing:.08em;color:var(--ink-2)}
+.ph.wide{aspect-ratio:450/160}
+.figbox .ph small,.figcard .ph small{display:block;margin-top:.3rem;font-size:.62rem;text-transform:uppercase;letter-spacing:.12em}
+.figbox.missing img,.figcard.missing>img{display:none}
+.figbox.missing .ph,.figcard.missing .ph{display:grid}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* ---------- photo carousel (portrait strip) ---------- */
+.carousel{position:relative;outline:none;margin:0 0 3rem}
+.carousel:focus-visible{outline:2px solid var(--accent);outline-offset:6px}
+.carousel .track{display:flex;gap:1.4rem;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;padding:.6rem .2rem 1rem;scrollbar-width:none}
+.carousel .track::-webkit-scrollbar{display:none}
+@media (prefers-reduced-motion:reduce){.carousel .track{scroll-behavior:auto}}
+.carousel .slide{flex:0 0 calc((100% - 2.8rem)/3);scroll-snap-align:start;margin:0;position:relative;background:var(--paper-2);border:1px solid var(--rule);padding:.5rem .5rem .6rem;box-shadow:var(--shadow);transform:rotate(var(--r,0deg))}
+.carousel .slide:nth-child(3n+1){--r:-.8deg}.carousel .slide:nth-child(3n+2){--r:.6deg}.carousel .slide:nth-child(3n){--r:-.3deg}
+.carousel .slide::before{content:"";position:absolute;left:35%;top:-.5rem;width:3.6rem;height:.9rem;background:var(--tape);transform:rotate(-4deg);z-index:2}
+@media (max-width:1100px){.carousel .slide{flex-basis:calc((100% - 1.4rem)/2)}}
+@media (max-width:640px){.carousel .slide{flex-basis:84%}}
+.carousel .slide img{display:block;width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;max-width:100%;filter:saturate(.9)}
+.carousel .slide .ph{display:none;aspect-ratio:3/4;border:1px dashed var(--rule);padding:.8rem;place-content:start;font-family:var(--f-mono);font-size:.68rem;letter-spacing:.08em;color:var(--ink-2)}
+.carousel .slide .ph small{display:block;margin-top:.3rem;font-size:.6rem;text-transform:uppercase;letter-spacing:.12em}
+.carousel .slide.missing img{display:none}.carousel .slide.missing .ph{display:grid}
+.carousel figcaption{font-family:var(--f-mono);font-size:.62rem;letter-spacing:.08em;color:var(--ink-2);margin-top:.5rem;text-transform:uppercase;line-height:1.5}
+.carnav{display:flex;align-items:center;justify-content:space-between;gap:1rem;margin-top:.4rem;padding:0 .2rem}
+.carbtn{font-family:var(--f-mono);font-size:.9rem;border:1px solid var(--rule);background:transparent;color:var(--ink-2);width:2.1rem;height:2.1rem;border-radius:50%;cursor:pointer;transition:all .2s}
+.carbtn:hover{border-color:var(--ink);color:var(--ink)}
+.dots{display:flex;gap:.45rem}
+.dots button{width:.55rem;height:.55rem;border-radius:50%;border:1px solid var(--ink-2);background:transparent;padding:0;cursor:pointer}
+.dots button[aria-selected="true"]{background:var(--accent);border-color:var(--accent)}
+#carcount{color:var(--ink-2);font-size:.7rem}
+
+/* ---------- research line cards (home) ---------- */
+.lines{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2.6rem 3.4rem}
+.lines .line:nth-child(even){margin-top:3rem}
+@media (max-width:860px){.lines{grid-template-columns:1fr;gap:2.4rem}.lines .line:nth-child(even){margin-top:0}}
+.line{display:block;text-decoration:none;border-top:1px solid var(--ink);padding-top:1rem;max-width:36rem;position:relative;transition:transform .25s}
+.line:hover{transform:translateY(-3px)}
+.line .figbox{background:var(--paper-2);border:1px solid var(--rule);padding:.6rem;margin:.2rem 0 1rem;transform:rotate(-.5deg);transition:transform .25s}
+.line:nth-child(even) .figbox{transform:rotate(.6deg)}
+.line:hover .figbox{transform:rotate(0)}
+.line .taxa{font-family:var(--f-display);font-style:italic;font-size:.95rem;color:var(--moss);margin-bottom:.6rem}
+.line h3{font-size:1.5rem;letter-spacing:-.01em;font-variation-settings:"SOFT" 50,"opsz" 48;margin-bottom:.7rem}
+.line p{color:var(--ink-2);font-size:1.02rem}
+.line .go{display:inline-block;margin-top:.9rem;font-family:var(--f-mono);font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;color:var(--accent)}
+
+/* ---------- scales index ---------- */
+.scales{display:grid;gap:0;border-top:1px solid var(--rule);max-width:24rem}
+.scales a{display:grid;gap:.25rem;padding:.9rem 0;border-bottom:1px solid var(--rule);text-decoration:none;transition:padding-left .25s}
+.scales a:hover{padding-left:.5rem}
+.scales b{font-weight:500;font-size:1rem;line-height:1.35}
+
+/* ---------- research view ---------- */
+.research-intro{padding-top:2.5rem}
+.rline .sec-head h2{font-size:clamp(1.7rem,3.4vw,2.6rem);margin-top:.4rem}
+.rline .figcard{max-width:24rem}
+
+/* ---------- teaching (single) ---------- */
+.teach-one{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);gap:2rem 3rem;align-items:start}
+@media (max-width:860px){.teach-one{grid-template-columns:1fr}}
+.teach-one .when{font-family:var(--f-mono);font-size:.72rem;letter-spacing:.1em;color:var(--accent)}
+.teach-one h3{font-size:1.9rem;margin:.5rem 0 .9rem;font-variation-settings:"SOFT" 40,"opsz" 48}
+.teach-one h3 a{text-decoration:none}.teach-one h3 a:hover{text-decoration:underline;text-decoration-color:var(--accent)}
+.teach-one p{color:var(--ink-2);font-size:1.02rem;max-width:var(--measure)}
+.teach-one p+p{margin-top:1rem}
+.teach-one p.mono{font-size:.74rem;letter-spacing:.04em}
+
+/* ---------- word cloud ---------- */
+.cloudbox{margin:0 0 2.4rem;max-width:56rem}
+.cloud{display:block;width:100%;height:auto;font-family:var(--f-mono)}
+.cloud .c1{fill:var(--ink)}.cloud .c2{fill:var(--accent)}.cloud .c3{fill:var(--moss)}.cloud .c4{fill:var(--ink-2)}
+.cloudbox figcaption{font-family:var(--f-mono);font-size:.68rem;letter-spacing:.06em;color:var(--ink-2);margin-top:.6rem}
+
+/* ---------- altmetric ---------- */
+.pub .alt{width:3.4rem;min-height:1px;display:flex;justify-content:flex-end;padding-top:.2rem}
+.pub .alt .altmetric-embed{display:block}
+.findus .place-card{max-width:30rem}
 </style>
 </head>
 <body>
@@ -343,10 +425,10 @@ footer{padding-top:3rem;margin-top:5rem;border-top:1px solid var(--rule);display
 
 <aside class="rail">
   <div>
-    <a class="brand" href="#top" style="text-decoration:none">Perez Lab<small>RJB · CSIC · Madrid</small></a>
+    <a class="brand" href="#top" style="text-decoration:none">Computational<br>Evolutionary<br>Dynamics<small>RJB · CSIC · Madrid</small></a>
     <nav aria-label="Sections">
-      <a href="#top" data-view="home">The lab</a>
-      <a href="#research" data-view="home">Research</a>
+      <a href="#top" data-view="home">The group</a>
+      <a href="#research" data-view="research">Research</a>
       <a href="#tools" data-view="home">Software</a>
       <a href="#publications" data-view="home">Publications</a>
       <a href="#teaching" data-view="home">Teaching</a>
@@ -354,7 +436,6 @@ footer{padding-top:3rem;margin-top:5rem;border-top:1px solid var(--rule);display
       <a href="#contact" data-view="home">Contact</a>
     </nav>
   </div>
-  <div class="newick" aria-hidden="true"><span>((Pilosocereus:0.42,(Kleinia:0.18,Euphorbia:0.21):0.33):0.61,((Osteoglossum:0.27,Arapaima:0.25):0.44,Hoplias:0.58):0.39,(HIV_phylodynamics:0.31,primates_BiSSE:0.29):0.52); ((Pilosocereus:0.42,(Kleinia:0.18,Euphorbia:0.21):0.33):0.61,((Osteoglossum:0.27,Arapaima:0.25):0.44,Hoplias:0.58):0.39,(HIV_phylodynamics:0.31,primates_BiSSE:0.29):0.52); </span></div>
   <div class="foot">40.41° N<br>3.69° W<br>Plaza de Murillo 2</div>
 </aside>
 
@@ -365,7 +446,7 @@ footer{padding-top:3rem;margin-top:5rem;border-top:1px solid var(--rule);display
 
 <section class="hero">
   <div class="topbar">
-    <div class="kicker"><span class="dot" aria-hidden="true"></span><span class="eyebrow">Computational evolutionary biology</span><span class="eyebrow">Real Jardín Botánico, CSIC</span></div>
+    <div class="kicker"><span class="dot" aria-hidden="true"></span><span class="eyebrow">Perez Lab</span><span class="eyebrow">Real Jardín Botánico, CSIC</span></div>
     <div class="social" aria-label="Profiles">
       <a href="https://scholar.google.com/citations?user=b0vBInIAAAAJ&hl=en" target="_blank" rel="noopener" title="Google Scholar"><svg><use href="#i-scholar"/></svg></a>
       <a href="https://github.com/manolofperez" target="_blank" rel="noopener" title="GitHub"><svg><use href="#i-github"/></svg></a>
@@ -375,8 +456,8 @@ footer{padding-top:3rem;margin-top:5rem;border-top:1px solid var(--rule);display
     </div>
   </div>
   <div>
-    <h1>Perez Lab</h1>
-    <p class="thesis">The Perez Lab builds <strong>deep learning and Bayesian methods</strong> that turn genomes and phylogenies into histories: how lineages split, spread, adapt and go extinct, from Brazilian cacti and Amazonian fishes to malaria vectors and HIV.</p>
+    <h1 class="sr-only">Computational Evolutionary Dynamics group (Perez Lab), Real Jardín Botánico, CSIC, Madrid</h1>
+    <p class="thesis">Welcome to the Computational Evolutionary Dynamics group. We study how lineages originate, spread, adapt and go extinct, from populations to the whole tree of life, using <strong>computational models that learn from genomes and phylogenies</strong>.</p>
     <div class="cta">
       <a class="btn" href="#research">What we do <span aria-hidden="true">→</span></a>
       <a class="btn ghost" href="#people">Who we are</a>
@@ -384,82 +465,71 @@ footer{padding-top:3rem;margin-top:5rem;border-top:1px solid var(--rule);display
   </div>
   <div class="specimen">
     <figure class="photo">
-      <img src="images/rjb.jpg" alt="The Real Jardín Botánico in Madrid" onerror="this.parentNode.classList.add('missing')">
+      <img src="images/rjb.jpg" alt="The Pabellón Villanueva of the Real Jardín Botánico in Madrid, with a palm tree and daffodils in front" onerror="this.parentNode.classList.add('missing')">
       <div class="ph" aria-hidden="true"><span>images/rjb.jpg</span><small>photo of the garden goes here</small></div>
-      <figcaption>Pabellón Villanueva, Real Jardín Botánico · photo Antonello Dellanotte © RJB-CSIC</figcaption>
+      <figcaption>Pabellón Villanueva, Real Jardín Botánico · photo Ana Fegies</figcaption>
     </figure>
-    <div class="label" aria-label="Specimen label">
-      <dl>
-        <dt>Fam.</dt><dd>Perez Lab</dd>
-        <dt>Det.</dt><dd>Manolo F. Perez</dd>
-        <dt>Loc.</dt><dd>Real Jardín Botánico, CSIC</dd>
-        <dt>Hab.</dt><dd>phylogenies · genomes · deep learning</dd>
-        <dt>Coll.</dt><dd>Plaza de Murillo 2, Madrid</dd>
-      </dl>
-      <span class="stamp">det.<br>MFP</span>
-    </div>
   </div>
 </section>
 
-<!-- ================= THE LAB ================= -->
+<!-- ================= THE GROUP ================= -->
 <section id="lab" class="rv">
   <div class="sec-head">
-    <h2>The lab</h2>
-    <p class="lede">Evolutionary biology and machine learning, inside one of Europe's oldest botanical gardens.</p>
+    <h2>The group</h2>
+    <p class="lede">Evolutionary biology across scales, answered with computation.</p>
   </div>
   <div class="about">
     <div>
-      <div class="place-card">
-        <div class="eyebrow">Where we are</div>
-        <h3>Real Jardín Botánico<br><span>CSIC</span></h3>
-        <dl>
-          <dt>Est.</dt><dd>1755, by royal decree of Ferdinand VI; a CSIC research centre since 1939</dd>
-          <dt>Living</dt><dd>5,500+ plant species in an eight-hectare garden</dd>
-          <dt>Dried</dt><dd>the MA herbarium, a reference collection for Iberian and American flora</dd>
-          <dt>Where</dt><dd>Plaza de Murillo 2, beside the Prado, central Madrid</dd>
-        </dl>
-        <a class="btn ghost" href="https://rjb.csic.es/" target="_blank" rel="noopener">rjb.csic.es ↗</a>
+      <div class="scales">
+        <a href="#research-micro"><span class="eyebrow">Microevolution</span><b>Populations, phylogeography and species boundaries</b></a>
+        <a href="#research-macro"><span class="eyebrow">Macroevolution</span><b>Speciation, extinction and diversification</b></a>
+        <a href="#research-phylo"><span class="eyebrow">Phylodynamics</span><b>Outbreak dynamics from pathogen phylogenies</b></a>
+        <a href="#research-methods"><span class="eyebrow">CISGeM</span><b>Climate-informed spatial genetic models</b></a>
       </div>
     </div>
     <div class="prose">
-      <p>The lab is based at the Real Jardín Botánico in Madrid, a living museum with more than 265 years of history and a research centre of the Spanish National Research Council (CSIC). The garden's mission is to understand and conserve the biodiversity of plants, fungi and other organisms, and to train people to do the same at every level of education. We add a computational layer to that mission.</p>
-      <p>Our work sits on complex diversification processes: the recent, messy, incompletely sorted parts of the tree of life where species boundaries blur and demography leaves its clearest marks. To get at them we develop Bayesian and machine-learning methods, in particular neural networks trained on simulated data, for species delimitation, phylogeography, population genetics, and phylogenetic and diversification analyses.</p>
-      <p>Being inside a botanical garden shapes the questions. Pleistocene refugia in Neotropical cacti, admixture in the Canarian flora and the conservation of threatened endemics sit next to projects on Amazonian fishes, primate diversification and the transmission dynamics of pathogens such as HIV and the malaria vectors of the <em class="sp">Anopheles gambiae</em> complex. The same simulators and networks serve all of them.</p>
+      <p>We study how lineages respond and adapt to a changing world, and how those responses accumulate over time. Our work spans from population-level processes (the microevolutionary scale: gene flow, demographic change, local adaptation, the drawing of species boundaries) to their long-term consequences (the macroevolutionary scale: speciation, extinction, diversification and the assembly of biogeographic regions), and to the much faster dynamics of pathogen outbreaks, where the same evolutionary logic plays out in weeks rather than millennia.</p>
+      <p>We answer these questions with computational models that leverage big data from multiple lines of evidence, including population genomics, phylogenetic trees, phenotypic traits, geographic distributions and palaeoclimate reconstructions. Because the questions rarely fit the assumptions of existing tools, much of our work is methodological: we build simulation-based inference frameworks, from Approximate Bayesian Computation to deep neural networks that read phylogenies directly, and we test them on real biological systems, from Neotropical cacti and Amazonian fishes to the Canarian flora, HIV and malaria vectors.</p>
+      <p>The group is based at the Real Jardín Botánico (CSIC) in Madrid and is led by Manolo Fernandez Perez. Everything we build is open, and we teach the methods we develop.</p>
     </div>
   </div>
 </section>
 
-<!-- ================= RESEARCH ================= -->
-<section id="research" class="rv">
+<!-- ================= RESEARCH LINES (home cards) ================= -->
+<section id="lines" class="rv">
   <div class="sec-head">
     <h2>Research lines</h2>
-    <p class="lede">Four threads, one toolbox. Each line pairs a biological question with the simulation-based inference needed to answer it.</p>
+    <p class="lede">Four lines, one toolbox. Open any of them for the full story, the systems we work on and the papers behind it.</p>
   </div>
   <div class="lines">
-    <article>
-      <div class="glyph" aria-hidden="true"><svg viewBox="0 0 40 40"><path d="M4 20h10M14 20V9h12M14 20v11h12M26 9V4h10M26 9v5h10M26 31v-5h10M26 31v5h10"/></svg></div>
-      <div class="taxa">HIV · primates · birth–death models</div>
-      <h3>Deep learning from phylogenies</h3>
-      <p>Tree representations and neural architectures that let a network read a phylogeny directly, for model selection and parameter estimation in phylodynamics (BD, BDEI, BDSS) and macroevolutionary diversification (BiSSE and relatives). PhyloCNN is the current flagship.</p>
-    </article>
-    <article>
-      <div class="glyph" aria-hidden="true"><svg viewBox="0 0 40 40"><circle cx="12" cy="14" r="7"/><circle cx="27" cy="25" r="8"/><path d="M19 14h5M24 11l3 3-3 3" opacity=".6"/></svg></div>
+    <a class="line" href="#research-micro">
+      <div class="figbox"><img src="images/research-micro.jpg" alt="Microevolution: populations, phylogeography and species boundaries" loading="lazy" onerror="this.parentNode.classList.add('missing')"><div class="ph" aria-hidden="true"><span>images/research-micro.jpg</span><small>figure goes here</small></div></div>
       <div class="taxa">Pilosocereus · Kleinia · Euphorbia · Hoplias</div>
-      <h3>Species delimitation &amp; phylogeography of recent radiations</h3>
-      <p>Where coalescent methods and taxonomy disagree, we simulate under explicit demographic models and let CNNs or ABC decide: interglacial microrefugia in cactus complexes, island admixture in Macaronesia, and species complexes in the gray zone of speciation.</p>
-    </article>
-    <article>
-      <div class="glyph" aria-hidden="true"><svg viewBox="0 0 40 40"><path d="M6 30c6-14 10-14 14-8s8 8 14-10"/><path d="M6 34h28" opacity=".5"/><path d="M10 6l3 5M30 6l-3 5"/></svg></div>
-      <div class="taxa">Osteoglossiformes · Characiformes · Loricariidae</div>
-      <h3>Genomic &amp; cytogenomic resources for non-model species</h3>
-      <p>Combining population genomics with comparative cytogenetics in Neotropical fishes: karyotype turnover, neo-sex chromosomes and chromosomal rearrangements as drivers of divergence in arowanas, arapaima, trahiras and armored catfish.</p>
-    </article>
-    <article>
-      <div class="glyph" aria-hidden="true"><svg viewBox="0 0 40 40"><path d="M20 36V14M20 14c-6 0-10-4-10-10 6 0 10 4 10 10zM20 20c6 0 10-4 10-10-6 0-10 4-10 10z"/><path d="M8 36h24" opacity=".5"/></svg></div>
-      <div class="taxa">Anopheles · steppe biota · threatened endemics</div>
-      <h3>Climate, conservation &amp; generative models</h3>
-      <p>Species distribution modelling and remote-sensing data to assess climate-change impacts on endangered species, and continental-scale reconstructions of responses to Quaternary change. The newest branch applies generative models to evolutionary inference in malaria vectors, and asks how AI should be used in science at all.</p>
-    </article>
+      <h3>Microevolution: populations, phylogeography &amp; species boundaries</h3>
+      <p>Gene flow, demographic history and colonisation routes read from population genomes, and the limits of species in recent, fragmented radiations.</p>
+      <span class="go">Read more →</span>
+    </a>
+    <a class="line" href="#research-macro">
+      <div class="figbox"><img src="images/research-macro.jpg" alt="Macroevolution: speciation, extinction and diversification" loading="lazy" onerror="this.parentNode.classList.add('missing')"><div class="ph" aria-hidden="true"><span>images/research-macro.jpg</span><small>figure goes here</small></div></div>
+      <div class="taxa">primates · Cactaceae · steppe biota</div>
+      <h3>Macroevolution: speciation, extinction &amp; diversification</h3>
+      <p>Rates of speciation and extinction estimated from the shape of phylogenies, species delimitation that integrates genomes and traits, and historical biogeography.</p>
+      <span class="go">Read more →</span>
+    </a>
+    <a class="line" href="#research-phylo">
+      <div class="figbox"><img src="images/research-phylo.jpg" alt="Phylodynamics: outbreak dynamics from pathogen phylogenies" loading="lazy" onerror="this.parentNode.classList.add('missing')"><div class="ph" aria-hidden="true"><span>images/research-phylo.jpg</span><small>figure goes here</small></div></div>
+      <div class="taxa">HIV · Anopheles gambiae</div>
+      <h3>Phylodynamics: outbreak dynamics from pathogen phylogenies</h3>
+      <p>Transmission parameters such as the basic reproduction number and sampling effort, inferred from trees of pathogen sequences.</p>
+      <span class="go">Read more →</span>
+    </a>
+    <a class="line" href="#research-methods">
+      <div class="figbox"><img src="images/research-cisgem.jpg" alt="CISGeM: climate-informed spatial genetic models" loading="lazy" onerror="this.parentNode.classList.add('missing')"><div class="ph" aria-hidden="true"><span>images/research-cisgem.jpg</span><small>figure goes here</small></div></div>
+      <div class="taxa">Homo sapiens · palaeoclimate · neural networks</div>
+      <h3>CISGeM: climate-informed spatial genetic models</h3>
+      <p>Populations spreading across a palaeoclimate-driven landscape, from the pan-African origin of <em class="sp">Homo sapiens</em> outwards, and deep learning brought into these models with Andrea Manica.</p>
+      <span class="go">Read more →</span>
+    </a>
   </div>
 </section>
 
@@ -478,16 +548,10 @@ footer{padding-top:3rem;margin-top:5rem;border-top:1px solid var(--rule);display
       <a href="https://github.com/manolofperez/CNN_Canarias" target="_blank" rel="noopener"><span><span class="name">CNN_Canarias</span><p class="desc">Phylogeographic model testing for the Canarian flora. <i>Molecular Ecology</i> 2024.</p></span><span class="arrow">↗</span></a>
       <a href="https://github.com/manolofperez/Physalia_MLPopGen" target="_blank" rel="noopener"><span><span class="name">Physalia_MLPopGen</span><p class="desc">Course materials: machine learning for population genetics (2023, 2025, 2026 editions).</p></span><span class="arrow">↗</span></a>
     </div>
-    <pre class="term" aria-label="Typical PhyloCNN workflow"><span class="c"># a typical run, start to finish</span>
-<span class="k">$</span> python generate_parameters.py <span class="a">--model BDSS</span> \
-    <span class="a">--R0 1.5,5 --tree-size 200,500</span>
-<span class="k">$</span> simulate_trees  params.csv  <span class="c">→ trees.nwk</span>
-<span class="k">$</span> python encode_trees.py trees.nwk <span class="c">→ encoded.csv</span>
-<span class="k">$</span> jupyter nbconvert --execute train_CNN.ipynb
-<span class="c">  epoch 48/50  val_mae 0.041  ✓</span>
-<span class="k">$</span> python predict.py empirical_HIV.nwk
-<span class="c">  R0 = 2.31 [1.94, 2.70]   sampling p = 0.26</span>
-<span class="k">$</span> <span class="cursor"></span></pre>
+    <figure class="figcard">
+      <img src="images/software.jpg" alt="PhyloCNN workflow from tree to estimates" loading="lazy" onerror="this.parentNode.classList.add('missing')"><div class="ph wide" aria-hidden="true"><span>images/software.jpg</span><small>figure goes here</small></div>
+      <figcaption>From a tree to an estimate: the PhyloCNN pipeline simulates trees under a model, encodes them, trains a network and returns parameters with confidence intervals.</figcaption>
+    </figure>
   </div>
 </section>
 
@@ -497,6 +561,72 @@ footer{padding-top:3rem;margin-top:5rem;border-top:1px solid var(--rule);display
     <h2>Publications</h2>
     <p class="lede">Peer-reviewed articles, preprints and book chapters. The full record lives on <a href="https://scholar.google.com/citations?user=b0vBInIAAAAJ&hl=en" target="_blank" rel="noopener">Google Scholar</a> and <a href="https://orcid.org/0000-0002-4642-7793" target="_blank" rel="noopener">ORCID</a>.</p>
   </div>
+  <figure class="cloudbox">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 720" class="cloud" role="img" aria-label="Word cloud of terms from the group's publication titles since 2021">
+
+<text transform="translate(338,578)" font-size="150" class="c1">deep learning</text>
+<text transform="translate(332,438)" font-size="130" class="c2">Characiformes</text>
+<text transform="translate(249,319)" font-size="117" class="c3">sex chromosomes</text>
+<text transform="translate(239,101)" font-size="117" class="c1">Neotropical</text>
+<text transform="translate(892,220)" font-size="117" class="c4">phylogeny</text>
+<text transform="translate(107,224)" font-size="117" class="c2">Teleostei</text>
+<text transform="translate(224,691)" font-size="98" class="c1">phylogeography</text>
+<text transform="translate(77,709) rotate(-90)" font-size="85" class="c1">genomic data</text>
+<text transform="translate(987,45)" font-size="50" class="c2">species delimitation</text>
+<text transform="translate(1078,101)" font-size="50" class="c3">speciation</text>
+<text transform="translate(1577,500) rotate(-90)" font-size="50" class="c1">armored catfish</text>
+<text transform="translate(1048,626)" font-size="50" class="c4">Siluriformes</text>
+<text transform="translate(1073,674)" font-size="50" class="c2">Loricariidae</text>
+<text transform="translate(1055,361)" font-size="50" class="c1">diversification</text>
+<text transform="translate(164,537) rotate(-90)" font-size="50" class="c1">Hoplias</text>
+<text transform="translate(847,479)" font-size="47" class="c2">species complex</text>
+<text transform="translate(1220,140)" font-size="47" class="c3">Erythrinus</text>
+<text transform="translate(1177,706)" font-size="38" class="c1">machine learning</text>
+<text transform="translate(215,707) rotate(-90)" font-size="38" class="c4">evolutionary dynamics</text>
+<text transform="translate(112,611) rotate(-90)" font-size="38" class="c2">microbial pathogens</text>
+<text transform="translate(435,353)" font-size="32" class="c1">integrative taxonomy</text>
+<text transform="translate(326,148)" font-size="32" class="c1">Harttia</text>
+<text transform="translate(467,478)" font-size="32" class="c2">generative models</text>
+<text transform="translate(666,605)" font-size="30" class="c3">demographic inference</text>
+<text transform="translate(686,129)" font-size="30" class="c1">malaria vectors</text>
+<text transform="translate(249,473)" font-size="30" class="c4">PhyloCNN</text>
+<text transform="translate(1299,289)" font-size="30" class="c2">phylodynamics</text>
+<text transform="translate(296,608)" font-size="30" class="c1">Pan-African model</text>
+<text transform="translate(18,73)" font-size="30" class="c1">Homo sapiens</text>
+<text transform="translate(264,245)" font-size="22" class="c2">morphological evolution</text>
+<text transform="translate(559,96)" font-size="22" class="c3">AI</text>
+<text transform="translate(1372,441)" font-size="22" class="c1">phylogenomics</text>
+<text transform="translate(1328,476)" font-size="22" class="c4">model testing</text>
+<text transform="translate(533,124)" font-size="22" class="c2">admixture</text>
+<text transform="translate(1396,99)" font-size="22" class="c1">Canarian</text>
+<text transform="translate(1449,399)" font-size="22" class="c1">Kleinia</text>
+<text transform="translate(1107,245)" font-size="22" class="c2">neriifolia</text>
+<text transform="translate(129,121)" font-size="22" class="c3">malabaricus</text>
+<text transform="translate(61,43)" font-size="22" class="c1">Macaronesian</text>
+<text transform="translate(175,680) rotate(-90)" font-size="22" class="c4">Euphorbia</text>
+<text transform="translate(732,154)" font-size="22" class="c2">balsamifera</text>
+<text transform="translate(985,121)" font-size="22" class="c1">stdpopsim</text>
+<text transform="translate(508,22)" font-size="22" class="c1">genome simulations</text>
+<text transform="translate(796,25)" font-size="22" class="c2">systematics</text>
+<text transform="translate(738,216)" font-size="22" class="c3">biogeography</text>
+<text transform="translate(727,182)" font-size="22" class="c1">Pleistocene</text>
+<text transform="translate(1466,649)" font-size="22" class="c4">radiation</text>
+<text transform="translate(1035,69)" font-size="22" class="c2">conservation</text>
+<text transform="translate(624,245)" font-size="22" class="c1">evolutionary history</text>
+<text transform="translate(696,535)" font-size="22" class="c1">Arapaimas</text>
+<text transform="translate(223,536)" font-size="22" class="c2">Arowanas</text>
+<text transform="translate(221,562)" font-size="22" class="c3">congruent</text>
+<text transform="translate(1296,314)" font-size="18" class="c1">evolutionary responses</text>
+<text transform="translate(731,505)" font-size="18" class="c4">European</text>
+<text transform="translate(1312,247)" font-size="18" class="c2">steppe biota</text>
+<text transform="translate(1002,146)" font-size="18" class="c1">Quaternary</text>
+<text transform="translate(1341,63)" font-size="18" class="c1">climate change</text>
+<text transform="translate(242,465) rotate(-90)" font-size="18" class="c2">demographic modeling</text>
+<text transform="translate(21,699) rotate(-90)" font-size="18" class="c3">genetic differentiation</text>
+<text transform="translate(1338,382)" font-size="18" class="c1">Pyrrhulina</text>
+</svg>
+    <figcaption>What we write about: the words of every title since 2021, sized by how often they appear.</figcaption>
+  </figure>
   <div class="pubtop">
     <div class="filters" role="group" aria-label="Filter publications">
       <button class="chip" aria-pressed="true" data-f="all" id="f-all">All</button>
@@ -517,29 +647,19 @@ footer{padding-top:3rem;margin-top:5rem;border-top:1px solid var(--rule);display
 <!-- ================= TEACHING ================= -->
 <section id="teaching" class="rv">
   <div class="sec-head">
-    <h2>Teaching &amp; talks</h2>
-    <p class="lede">Courses and workshops on simulation-based inference, from ABC in 2014 to deep learning today.</p>
+    <h2>Teaching</h2>
+    <p class="lede">We teach the methods we build, to biologists who want to use them on their own data.</p>
   </div>
-  <div class="teach">
+  <div class="teach-one">
+    <figure class="figcard">
+      <img src="images/teaching.jpg" alt="Machine Learning for Population Genetics course" loading="lazy" onerror="this.parentNode.classList.add('missing')"><div class="ph" aria-hidden="true"><span>images/teaching.jpg</span><small>figure goes here</small></div>
+      <figcaption>Course page at <a href="https://www.physalia-courses.org/courses-workshops/deep-learning-in-popgen/" target="_blank" rel="noopener">Physalia Courses</a> · materials on GitHub: <a href="https://github.com/manolofperez/Physalia_MLPopGen" target="_blank" rel="noopener">Physalia_MLPopGen</a>.</figcaption>
+    </figure>
     <article>
-      <div class="when">2023 · 2025 · 2026</div>
-      <h3>Machine Learning for Population Genetics</h3>
-      <p>Recurring international course with Physalia Courses. Simulation, summary statistics, CNNs on genotype matrices and trees, and how to trust (or not) a trained network.</p>
-    </article>
-    <article>
-      <div class="when">2019 · UFSCar</div>
-      <h3>Spatial Methods in Phylogeography and Population Genetics</h3>
-      <p>One-week course for the Genetics and Evolution graduate program: species distribution modelling, isolation by distance and by environment, population structure, all in R.</p>
-    </article>
-    <article>
-      <div class="when">2015 · Evolution Meeting</div>
-      <h3>ABC model selection</h3>
-      <p>Lecture and practical at the NSF–SSB Phylogeography and Phylogenetics Workshop: simulating genetic data under demographic models and testing them with Approximate Bayesian Computation.</p>
-    </article>
-    <article>
-      <div class="when">2014 · UNICAMP</div>
-      <h3>Simulation and ABC for demographic model testing</h3>
-      <p>Lectures at the Phylogeography Workshop, Universidade Estadual de Campinas.</p>
+      <div class="when">2023 · 2025 · 2026 · Physalia Courses</div>
+      <h3><a href="https://www.physalia-courses.org/courses-workshops/deep-learning-in-popgen/" target="_blank" rel="noopener">Machine Learning for Population Genetics</a></h3>
+      <p>A recurring international course for biologists with no prior machine-learning background. It covers simulation of genetic data under demographic models, summary statistics and feature engineering, convolutional neural networks on genotype matrices and on trees, model selection and parameter estimation, and, above all, how to tell whether a trained network can be trusted on real data. Hands-on sessions in Python, with materials that participants take home and adapt to their own systems.</p>
+      <p class="mono">Deep learning for biologists has also been taught at an EMBO practical course.</p>
     </article>
   </div>
 </section>
@@ -548,12 +668,56 @@ footer{padding-top:3rem;margin-top:5rem;border-top:1px solid var(--rule);display
 <section id="contact" class="rv">
   <div class="sec-head">
     <h2>Contact</h2>
-    <div class="contact-intro">
-      <p class="lede">The lab is in the Real Jardín Botánico, next to the Prado, in central Madrid.</p>
-    <figure class="gate">
-      <img src="images/rjb-gate.jpg" alt="The Puerta Real of the Real Jardín Botánico, a neoclassical gate on the Paseo del Prado" loading="lazy" width="1400" height="933">
-      <figcaption>Puerta Real, Paseo del Prado · photo Antonello Dellanotte © RJB-CSIC</figcaption>
-    </figure>
+    <p class="lede">The group is in the Real Jardín Botánico, next to the Prado, in central Madrid.</p>
+  </div>
+  <div class="carousel" id="rjbcar" aria-roledescription="carousel" aria-label="Photographs of the Real Jardín Botánico">
+    <div class="track">
+          <figure class="slide">
+            <img src="images/rjb-1.jpg" alt="The Real Jardín Botánico, Madrid" loading="lazy" onerror="this.parentNode.classList.add('missing')"><div class="ph" aria-hidden="true"><span>images/rjb-1.jpg</span><small>photo goes here</small></div>
+            <figcaption>Real Jardín Botánico · photo Ana Fegies</figcaption>
+          </figure>
+          <figure class="slide">
+            <img src="images/rjb-2.jpg" alt="The Real Jardín Botánico, Madrid" loading="lazy" onerror="this.parentNode.classList.add('missing')"><div class="ph" aria-hidden="true"><span>images/rjb-2.jpg</span><small>photo goes here</small></div>
+            <figcaption>Real Jardín Botánico · photo Ana Fegies</figcaption>
+          </figure>
+          <figure class="slide">
+            <img src="images/rjb-3.jpg" alt="The Real Jardín Botánico, Madrid" loading="lazy" onerror="this.parentNode.classList.add('missing')"><div class="ph" aria-hidden="true"><span>images/rjb-3.jpg</span><small>photo goes here</small></div>
+            <figcaption>Real Jardín Botánico · photo Ana Fegies</figcaption>
+          </figure>
+          <figure class="slide">
+            <img src="images/rjb-4.jpg" alt="The Real Jardín Botánico, Madrid" loading="lazy" onerror="this.parentNode.classList.add('missing')"><div class="ph" aria-hidden="true"><span>images/rjb-4.jpg</span><small>photo goes here</small></div>
+            <figcaption>Real Jardín Botánico · photo Ana Fegies</figcaption>
+          </figure>
+          <figure class="slide">
+            <img src="images/rjb-5.jpg" alt="The Real Jardín Botánico, Madrid" loading="lazy" onerror="this.parentNode.classList.add('missing')"><div class="ph" aria-hidden="true"><span>images/rjb-5.jpg</span><small>photo goes here</small></div>
+            <figcaption>Real Jardín Botánico · photo Ana Fegies</figcaption>
+          </figure>
+          <figure class="slide">
+            <img src="images/rjb-6.jpg" alt="The Real Jardín Botánico, Madrid" loading="lazy" onerror="this.parentNode.classList.add('missing')"><div class="ph" aria-hidden="true"><span>images/rjb-6.jpg</span><small>photo goes here</small></div>
+            <figcaption>Real Jardín Botánico · photo Ana Fegies</figcaption>
+          </figure>
+          <figure class="slide">
+            <img src="images/rjb-7.jpg" alt="The Real Jardín Botánico, Madrid" loading="lazy" onerror="this.parentNode.classList.add('missing')"><div class="ph" aria-hidden="true"><span>images/rjb-7.jpg</span><small>photo goes here</small></div>
+            <figcaption>Real Jardín Botánico · photo Ana Fegies</figcaption>
+          </figure>
+          <figure class="slide">
+            <img src="images/rjb-8.jpg" alt="The Real Jardín Botánico, Madrid" loading="lazy" onerror="this.parentNode.classList.add('missing')"><div class="ph" aria-hidden="true"><span>images/rjb-8.jpg</span><small>photo goes here</small></div>
+            <figcaption>Real Jardín Botánico · photo Ana Fegies</figcaption>
+          </figure>
+          <figure class="slide">
+            <img src="images/rjb-9.jpg" alt="The Real Jardín Botánico, Madrid" loading="lazy" onerror="this.parentNode.classList.add('missing')"><div class="ph" aria-hidden="true"><span>images/rjb-9.jpg</span><small>photo goes here</small></div>
+            <figcaption>Real Jardín Botánico · photo Ana Fegies</figcaption>
+          </figure>
+          <figure class="slide">
+            <img src="images/rjb-10.jpg" alt="The Real Jardín Botánico, Madrid" loading="lazy" onerror="this.parentNode.classList.add('missing')"><div class="ph" aria-hidden="true"><span>images/rjb-10.jpg</span><small>photo goes here</small></div>
+            <figcaption>Real Jardín Botánico · photo Ana Fegies</figcaption>
+          </figure>
+    </div>
+    <div class="carnav">
+      <button type="button" class="carbtn" id="carprev" aria-label="Previous photo">←</button>
+      <div class="dots" id="cardots" role="tablist" aria-label="Choose photo"></div>
+      <span class="mono" id="carcount"></span>
+      <button type="button" class="carbtn" id="carnext" aria-label="Next photo">→</button>
     </div>
   </div>
   <div class="contact">
@@ -571,16 +735,27 @@ footer{padding-top:3rem;margin-top:5rem;border-top:1px solid var(--rule);display
       </div>
     </div>
     <div class="join">
-      <h3>Join the lab</h3>
-      <p>We welcome students and postdocs who want to work between evolutionary biology and machine learning, whatever side they are coming from. If you have a question about speciation, phylogeography or diversification and suspect a simulator plus a neural network could answer it, write to us with a short note on what you would like to do.</p>
+      <h3>Join the group</h3>
+      <p>We welcome students and postdocs who want to work between evolutionary biology and machine learning, whatever side they are coming from. If you have a question about speciation, phylogeography, diversification or outbreak dynamics and suspect a simulator plus a neural network could answer it, write to us with a short note on what you would like to do.</p>
     </div>
   </div>
   <div class="findus">
-    <div class="map">
-      <div class="eyebrow">Finding us</div>
-      <p>Real Jardín Botánico, CSIC<br>Plaza de Murillo 2, 28014 Madrid<br><span class="mono">40.4113° N · 3.6911° W</span></p>
-      <p class="map-note">Metro Atocha or Banco de España; the public entrance is the Puerta de Murillo, opposite the Prado.</p>
-      <a class="btn ghost" href="https://www.google.com/maps/search/?api=1&query=Real+Jard%C3%ADn+Bot%C3%A1nico+CSIC+Plaza+de+Murillo+2+Madrid" target="_blank" rel="noopener">Open in Google Maps ↗</a>
+    <div>
+      <div class="place-card">
+        <div class="eyebrow">Where we are</div>
+        <h3>Real Jardín Botánico<br><span>CSIC</span></h3>
+        <dl>
+          <dt>Est.</dt><dd>1755, by royal decree of Ferdinand VI; a CSIC research centre since 1939</dd>
+          <dt>Living</dt><dd>5,500+ plant species in an eight-hectare garden</dd>
+          <dt>Dried</dt><dd>the MA herbarium, a reference collection for Iberian and American flora</dd>
+          <dt>Where</dt><dd>Plaza de Murillo 2, 28014 Madrid · <span class="mono">40.4113° N · 3.6911° W</span></dd>
+          <dt>Getting here</dt><dd>Metro Atocha or Banco de España; the public entrance is the Puerta de Murillo, opposite the Prado</dd>
+        </dl>
+        <div class="cta" style="margin-top:0">
+          <a class="btn ghost" href="https://rjb.csic.es/" target="_blank" rel="noopener">rjb.csic.es ↗</a>
+          <a class="btn ghost" href="https://www.google.com/maps/search/?api=1&query=Real+Jard%C3%ADn+Bot%C3%A1nico+CSIC+Plaza+de+Murillo+2+Madrid" target="_blank" rel="noopener">Google Maps ↗</a>
+        </div>
+      </div>
     </div>
     <div>
       <div class="mapframe">
@@ -592,13 +767,109 @@ footer{padding-top:3rem;margin-top:5rem;border-top:1px solid var(--rule);display
 
 </div><!-- /view-home -->
 
+<!-- ======================= RESEARCH VIEW ======================= -->
+<div id="view-research" hidden>
+
+<section id="research" class="people-head">
+  <div class="sec-head">
+    <h2>Research</h2>
+    <p class="lede">From micro- to macroevolution, and the bridges between them.</p>
+  </div>
+</section>
+
+<section class="research-intro">
+  <div class="about">
+    <div>
+      <div class="scales">
+        <a href="#research-micro"><span class="eyebrow">Microevolution</span><b>Populations, phylogeography and species boundaries</b></a>
+        <a href="#research-macro"><span class="eyebrow">Macroevolution</span><b>Speciation, extinction and diversification</b></a>
+        <a href="#research-phylo"><span class="eyebrow">Phylodynamics</span><b>Outbreak dynamics from pathogen phylogenies</b></a>
+        <a href="#research-methods"><span class="eyebrow">CISGeM</span><b>Climate-informed spatial genetic models</b></a>
+      </div>
+    </div>
+    <div class="prose">
+      <p>Evolutionary biology has grown rapidly in recent decades, driven by technological leaps in data acquisition and analysis, and the group's work has grown with it: from the phylogeography of a species complex of Neotropical cacti to neural networks that read rates of speciation and extinction directly from the shape of a tree.</p>
+      <p>Phylogeography was conceived in 1987 by John Avise and colleagues as the study of the principles and processes behind the spatial distribution of genealogical lineages. Because it joins demography (gene flow, historical population change, colonisation routes, species boundaries) with the dynamics of historical physical processes, geological and climatic, it has long been considered a bridge between population genetics, which deals with microevolutionary processes, and phylogenetic systematics, which deals with macroevolutionary patterns. Connecting these scales has defined the group's trajectory from the beginning.</p>
+      <p>As the field evolved, so did our way of contributing to it. Our methodological work has moved through three phases, each building on the last: acquiring genomic data for non-model organisms, replacing description with explicit, model-based hypothesis testing, and, most recently, bringing deep learning to evolutionary inference. The four research lines below are where those phases now meet. Beyond the group's own papers, Manolo serves as an Associate Editor for <i>Systematic Biology</i> since 2022, handling several of the deep-learning manuscripts the journal receives, co-authored a review on navigating AI in science aimed at early-career STEM researchers, and has taught deep learning for biologists since 2023 at Physalia Courses and an EMBO practical course.</p>
+    </div>
+  </div>
+</section>
+
+<section id="research-micro" class="rline rv">
+  <div class="sec-head">
+    <div><span class="eyebrow">Microevolution</span><h2>Populations, phylogeography &amp; species boundaries</h2></div>
+    <p class="lede">What population genomes remember about gene flow, demographic history and the origin of species boundaries.</p>
+  </div>
+  <div class="about">
+    <div><figure class="figcard"><img src="images/research-micro.jpg" alt="Microevolution: populations, phylogeography and species boundaries" loading="lazy" onerror="this.parentNode.classList.add('missing')"><div class="ph" aria-hidden="true"><span>images/research-micro.jpg</span><small>figure goes here</small></div><figcaption>Populations exchanging migrants across a landscape; the genomic signature of that exchange is what we read.</figcaption></figure></div>
+    <div class="prose">
+      <p>The advent of next-generation sequencing transformed our ability to resolve evolutionary questions at the population level. Our early work focused on the theoretical and analytical sides of microevolutionary processes using high-throughput sequencing, mostly RADseq and target-capture data. In the Cactaceae we performed the first phylogenetic analyses in the family using nuclear data isolated from high-throughput sequencing, in a species-rich genus for which traditional markers had never been informative enough. The nuclear regions we obtained clarified the phylogeography of a major species complex, exposed incongruences in its taxonomy, and set off a series of studies to delimit species properly in a setting where fragmentation, incomplete lineage sorting and recent divergence blur the boundaries.</p>
+      <p>The same questions now run through very different systems: the recent admixture history of the Canarian <em class="sp">Kleinia neriifolia</em> and the Macaronesian sweet tabaiba, interglacial microrefugia in <em class="sp">Pilosocereus</em>, and species complexes of Neotropical freshwater fishes in which population genomics and comparative cytogenetics are combined to show how karyotype turnover, neo-sex chromosomes and chromosomal rearrangements drive divergence.</p>
+      <p>Beyond case studies, we also test the field's own methods. In a review of more than a thousand articles we showed how neglecting isolation by distance routinely confounds estimates of population structure, a critical oversight when those estimates feed conservation decisions.</p>
+      <p class="mono">Key papers: Perez et al. 2018 <i>Diversity and Distributions</i> · Rincón Barrado et al. 2024 <i>Molecular Ecology</i> · Souza et al. 2024 <i>Heredity</i> · Perez et al. 2016 <i>Molecular Phylogenetics and Evolution</i></p>
+    </div>
+  </div>
+</section>
+
+<section id="research-macro" class="rline rv">
+  <div class="sec-head">
+    <div><span class="eyebrow">Macroevolution</span><h2>Speciation, extinction &amp; diversification</h2></div>
+    <p class="lede">Rates and modes of diversification read from the shape of phylogenies, and the delimitation of the species that make them up.</p>
+  </div>
+  <div class="about">
+    <div><figure class="figcard"><img src="images/research-macro.jpg" alt="Macroevolution: speciation, extinction and diversification" loading="lazy" onerror="this.parentNode.classList.add('missing')"><div class="ph" aria-hidden="true"><span>images/research-macro.jpg</span><small>figure goes here</small></div><figcaption>A phylogeny with extinct lineages. Its topology and branch lengths carry information about speciation and extinction rates.</figcaption></figure></div>
+    <div class="prose">
+      <p>We are expanding the application of deep learning to macroevolutionary scales. The group is the main developer of <a href="https://github.com/manolofperez/phyloCNN" target="_blank" rel="noopener">PhyloCNN</a>, a neural network that extracts information directly from the topology of evolutionary trees to estimate accurate rates of speciation and extinction, including state-dependent models in which diversification depends on a lineage's traits. Its tree representation and architecture were designed around the questions biologists actually ask of their phylogenies, and tested on empirical datasets such as primate diversification.</p>
+      <p>Macroevolutionary patterns rest on correctly delimited species. In collaboration with colleagues at the Real Jardín Botánico we developed <a href="https://github.com/manolofperez/DeepID" target="_blank" rel="noopener">DeepID</a>, a method for species delimitation that integrates information from genomic data and phenotypic traits in a single framework, a form of integrative taxonomy that traditional likelihood-based tools cannot easily accommodate.</p>
+      <p>At the community level, we applied convolutional neural networks to the comparative phylogeography of five co-distributed species of plants and insects of the European steppe biome, showing congruent evolutionary responses to late Quaternary climate change. Alongside these new methods we continue to use established likelihood-based approaches for phylogenetic reconstruction, molecular dating, diversification analysis and historical biogeography, which remain the benchmark any new tool has to beat.</p>
+      <p class="mono">Key papers: Perez &amp; Gascuel 2025 <i>Systematic Biology</i> · Kirschner et al. 2022 <i>Nature Communications</i> · Romeiro-Brito et al. 2023 <i>American Journal of Botany</i></p>
+    </div>
+  </div>
+</section>
+
+<section id="research-phylo" class="rline rv">
+  <div class="sec-head">
+    <div><span class="eyebrow">Phylodynamics</span><h2>Outbreak dynamics from pathogen phylogenies</h2></div>
+    <p class="lede">The same evolutionary logic, played out in weeks: transmission parameters inferred from trees of pathogen sequences.</p>
+  </div>
+  <div class="about">
+    <div><figure class="figcard"><img src="images/research-phylo.jpg" alt="Phylodynamics: outbreak dynamics from pathogen phylogenies" loading="lazy" onerror="this.parentNode.classList.add('missing')"><div class="ph" aria-hidden="true"><span>images/research-phylo.jpg</span><small>figure goes here</small></div><figcaption>A transmission tree above the epidemic curve it implies. Sampled tips are marked.</figcaption></figure></div>
+    <div class="prose">
+      <p>A phylogeny of pathogen genomes sampled during an outbreak is a record of transmission. Birth–death models of phylodynamics describe that record in terms of the basic reproduction number, the infectious period and the probability that an infected host is sampled, with extensions for incubation periods (BDEI) and superspreading (BDSS). These models become intractable quickly, and this is where the tools we build for macroevolution find their second home: PhyloCNN estimates phylodynamic parameters and selects among models directly from the tree, with confidence intervals, and has been applied to HIV transmission clusters.</p>
+      <p>We are also extending generative models to evolutionary inference in malaria vectors, working with collaborators at Imperial College London on genomic data from the <em class="sp">Anopheles gambiae</em> complex, where the demographic history of the mosquito populations matters for vector control.</p>
+      <p>Connecting phylodynamics with diversification is deliberate. Both ask how lineages multiply and disappear through time; building methods that serve both keeps the group's work honest about what a tree can and cannot tell us.</p>
+      <p class="mono">Key papers: Perez &amp; Gascuel 2025 <i>Systematic Biology</i> · Eneli et al. 2025 <i>bioRxiv</i></p>
+    </div>
+  </div>
+</section>
+
+<section id="research-methods" class="rline rv">
+  <div class="sec-head">
+    <div><span class="eyebrow">CISGeM</span><h2>Climate-informed spatial genetic models</h2></div>
+    <p class="lede">Letting climate history, geography and genomes speak to each other, and teaching neural networks to read the result.</p>
+  </div>
+  <div class="about">
+    <div><figure class="figcard"><img src="images/research-cisgem.jpg" alt="CISGeM: climate-informed spatial genetic models" loading="lazy" onerror="this.parentNode.classList.add('missing')"><div class="ph" aria-hidden="true"><span>images/research-cisgem.jpg</span><small>figure goes here</small></div><figcaption>Simulations of populations spreading across a climate-driven landscape train a network that returns a posterior for the history behind the genomes.</figcaption></figure></div>
+    <div class="prose">
+      <p><strong>CISGeM</strong> (Climate-Informed Spatial Genetic Models) is a modelling framework developed in Andrea Manica's group at the University of Cambridge. It simulates the spread, growth and contraction of populations across a spatial grid in which local carrying capacity is driven by reconstructed palaeoclimate, tracking the genetic diversity that each history leaves behind. Competing scenarios of expansion, admixture and isolation can then be confronted with genomic data from living and ancient individuals, so that the climate of the past becomes an explicit part of the demographic model rather than a backdrop.</p>
+      <p>The flagship application is the evolution of our own species. In a study led by Cecilia Padilla-Iglesias, a pan-African model of structured, climate-driven population dynamics explains both the genetic and the morphological evolution of <em class="sp">Homo sapiens</em>, without invoking a single region of origin. The group contributed the inference side of that work, and it marks the point where the methods we built for cacti, fishes and pathogens meet human evolution.</p>
+      <p>We are now working with Andrea Manica to incorporate deep learning into CISGeM. Fitting climate-informed spatial models is expensive: each simulation is a full spatio-temporal history, and comparing it with data through summary statistics discards much of what the simulation contains. Neural networks trained directly on simulated spatial genetic landscapes can replace that bottleneck, allowing richer models, more parameters and larger genomic datasets to be analysed, and extending the framework beyond humans to any species with a reconstructable climatic past.</p>
+      <p>This line rests on the group's longer history with simulation-based inference. Before deep learning, we built Approximate Bayesian Computation frameworks to test explicit demographic scenarios where existing tools were too rigid: interglacial refugia versus long-distance dispersal in South American cacti, Pleistocene niche stability in arachnids, and the historical demography of wood storks in Brazilian wetlands. The same logic, simulate what you cannot write down as a likelihood, now runs at continental scale.</p>
+      <p class="mono">Key papers: Padilla-Iglesias et al. 2025 <i>bioRxiv</i> (accepted in <i>Nature</i>) · Perez et al. 2016 <i>Heredity</i> · Perez et al. 2022 <i>Molecular Ecology Resources</i> · Oliveira et al. 2020 <i>Ecography</i></p>
+    </div>
+  </div>
+  <p class="back"><a href="#top">← Back to the group</a></p>
+</section>
+
+</div><!-- /view-research -->
+
 <!-- ======================= PEOPLE VIEW ======================= -->
 <div id="view-people" hidden>
 
 <section id="people" class="people-head">
   <div class="sec-head">
     <h2>People</h2>
-    <p class="lede">The lab is young and growing. Students and collaborators will appear here as they join.</p>
+    <p class="lede">The group is young and growing. Students and collaborators will appear here as they join.</p>
   </div>
 </section>
 
@@ -634,24 +905,10 @@ footer{padding-top:3rem;margin-top:5rem;border-top:1px solid var(--rule);display
   </div>
 </section>
 
-<section id="route" class="rv">
-  <div class="sec-head">
-    <h2>Trajectory</h2>
-    <p class="lede">Collection localities, in order. Each stop added a group of organisms, or a method, that the lab still works with.</p>
-  </div>
-  <div class="route">
-    <div class="stop"><div class="pin"><i></i></div><div><div class="place">São Carlos, Brazil</div><div class="role">PhD in Evolutionary Genetics and Molecular Biology, Federal University of São Carlos (UFSCar). Cacti, microsatellites, anonymous nuclear markers, ABC.</div><div class="coord">22.02° S · 47.89° W</div></div></div>
-    <div class="stop"><div class="pin"><i></i></div><div><div class="place">São Carlos, Brazil</div><div class="role">Postdoctoral researcher, Fish Cytogenetics Lab, UFSCar. Arowanas, arapaima and the first CNNs for demographic inference.</div><div class="coord">22.02° S · 47.89° W</div></div></div>
-    <div class="stop"><div class="pin"><i></i></div><div><div class="place">Paris, France</div><div class="role">Muséum national d'Histoire naturelle. Deep learning from phylogenetic trees; the work that became PhyloCNN.</div><div class="coord">48.84° N · 2.36° E</div></div></div>
-    <div class="stop"><div class="pin"><i></i></div><div><div class="place">London, United Kingdom</div><div class="role">Research Fellow, I-X, Imperial College London. Generative models for malaria vectors and AI in science.</div><div class="coord">51.50° N · 0.18° W</div></div></div>
-    <div class="stop now"><div class="pin"><i></i></div><div><div class="place">Madrid, Spain</div><div class="role">Real Jardín Botánico, CSIC. Perez Lab.</div><div class="coord">40.41° N · 3.69° W · now</div></div></div>
-  </div>
-</section>
-
 <section id="members" class="rv">
   <div class="sec-head">
     <h2>Students &amp; collaborators</h2>
-    <p class="lede">The people the lab works with. Positions in the lab are listed under <a href="#contact">Contact</a>.</p>
+    <p class="lede">The people the group works with. Positions in the lab are listed under <a href="#contact">Contact</a>.</p>
   </div>
   <div class="members">
     <article class="member">
@@ -682,8 +939,8 @@ footer{padding-top:3rem;margin-top:5rem;border-top:1px solid var(--rule);display
 </div><!-- /view-people -->
 
 <footer>
-  <span>Perez Lab · Real Jardín Botánico, CSIC · Plaza de Murillo 2, 28014 Madrid</span>
-  <span>© <span id="year">2026</span> Perez Lab</span>
+  <span>Computational Evolutionary Dynamics group · Real Jardín Botánico, CSIC · Plaza de Murillo 2, 28014 Madrid</span>
+  <span>© <span id="year">2026</span> Computational Evolutionary Dynamics group</span>
 </footer>
 
 </main>
@@ -694,43 +951,46 @@ document.documentElement.classList.add('js');
 
 /* ---------- publications ---------- */
 const PUBS = [
-{y:2025,a:"PEREZ, M.F. & Gascuel, O.",t:"PhyloCNN: Improving tree representation and neural network architecture for deep learning from trees in phylodynamics and diversification studies",j:"Systematic Biology",v:"syaf082",u:"https://doi.org/10.1093/sysbio/syaf082",k:["ml"]},
-{y:2025,a:"Crilly, A., Malivert, A., Jørgensen, A.C.S., Heaney, C.E., Vera Gonzalez, G.I., Ghosh, M., … PEREZ, M.F. & Li, Z.",t:"Ten simple rules for navigating AI in science",j:"PLoS Computational Biology",v:"21(7), e1013259",u:"https://doi.org/10.1371/journal.pcbi.1013259",k:["ml"]},
-{y:2025,a:"Eneli, A.A., Siu, P.C., PEREZ, M.F., Burt, A., Fumagalli, M. & Mathieson, S.",t:"On the use of generative models for evolutionary inference of malaria vectors from genomic data",j:"bioRxiv",v:"2025.06.26.661760",u:"https://doi.org/10.1101/2025.06.26.661760",k:["ml"],pre:true},
-{y:2025,a:"Sassi, F.M.C., Souza, F.H.S., Shams, F., PEREZ, M.F., Ezaz, T., Deon, G.A., Xu, L. & Cioffi, M.D.B.",t:"Rapid turnover of sex chromosomes likely drives speciation in Neotropical armored catfish Harttia (Siluriformes, Loricariidae)",j:"bioRxiv",v:"2025.08.06.668863",u:"https://doi.org/10.1101/2025.08.06.668863",k:["fish"],pre:true},
-{y:2024,a:"Rincón Barrado, M., PEREZ, M.F., Villaverde, T., García-Verdugo, C., Caujapé-Castells, J., Riina, R. & Sanmartín, I.",t:"Phylogenomics and phylogeographic model testing using convolutional neural networks reveal a history of recent admixture in the Canarian Kleinia neriifolia",j:"Molecular Ecology",v:"33(21), e17537",u:"https://doi.org/10.1111/mec.17537",k:["ml","plants"]},
-{y:2024,a:"Souza, F.H., PEREZ, M.F., Ferreira, P.H., Bertollo, L.A., Ezaz, T., Charlesworth, D. & Cioffi, M.B.",t:"Multiple karyotype differences between populations of the Hoplias malabaricus (Teleostei; Characiformes), a species complex in the gray area of the speciation process",j:"Heredity",v:"133(4), 216–226",u:"https://doi.org/10.1038/s41437-024-00705-1",k:["fish"]},
-{y:2024,a:"Rincón Barrado, M., Villaverde, T., PEREZ, M.F., Sanmartín, I. & Riina, R.",t:"The sweet tabaiba or there and back again: phylogeographic history of the Macaronesian Euphorbia balsamifera",j:"Annals of Botany",v:"mcae001",u:"https://doi.org/10.1093/aob/mcae001",k:["plants"]},
-{y:2023,a:"Lauterbur, M.E., Cavassim, M.I.A., Gladstein, A.L., Gower, G., Pope, N.S., … PEREZ, M.F., … Gronau, I. (stdpopsim Consortium)",t:"Expanding the stdpopsim species catalog, and lessons learned for realistic genome simulations",j:"eLife",v:"12, RP84874",u:"https://elifesciences.org/reviewed-preprints/84874",k:[]},
-{y:2023,a:"Romeiro-Brito, M., Khan, G., PEREZ, M.F., Zappi, D.C., Taylor, N.P., Olsthoorn, G., Franco, F.F. & Moraes, E.M.",t:"Revisiting phylogeny, systematics, and biogeography of a Pleistocene radiation",j:"American Journal of Botany",v:"e16134",u:"https://doi.org/10.1002/ajb2.16134",k:["plants"]},
-{y:2023,a:"Machado, C.B. & PEREZ, M.F.",t:"Phylogeography for Neotropical Species Conservation: Lineages Through Time and Space",j:"In: Galetti Jr., P.M. (ed.) Conservation Genetics in the Neotropics. Springer, Cham",v:"",u:"https://doi.org/10.1007/978-3-031-34854-9_6",k:["chapter"]},
-{y:2023,a:"PEREZ, M.F., Toma, G.A., Souza, F.H.S., Ferreira, P.N., Ráb, P. & Cioffi, M.B.",t:"Integrating Genomic and Cytogenetic Data to Study the Evolutionary History of Arapaimas and Arowanas in the Neotropics",j:"In: Galetti Jr., P.M. (ed.) Conservation Genetics in the Neotropics. Springer, Cham",v:"",u:"https://doi.org/10.1007/978-3-031-34854-9_21",k:["chapter","fish"]},
-{y:2022,a:"Kirschner, P., PEREZ, M.F., Záveská, E., Sanmartín, I., Marquer, L., Schlick-Steiner, B., Alvarez, N., the STEPPE Consortium, Steiner, F.M. & Schönswetter, P.",t:"Congruent evolutionary responses of European steppe biota to late Quaternary climate change: insights from convolutional neural network based demographic modeling",j:"Nature Communications",v:"13, 1921",u:"https://www.nature.com/articles/s41467-022-29267-8",k:["ml","plants"]},
-{y:2022,a:"Ferreira, P.H., Souza, F.H.D., Moraes, R.L.R., PEREZ, M.F., Sassi, F.D.M., Viana, P.F., Feldberg, E., Ezaz, T., Liehr, T., Bertollo, L.A. & Cioffi, M.B.",t:"The genetic differentiation of Pyrrhulina (Teleostei, Characiformes) species is likely influenced by both geographical distribution and chromosomal rearrangements",j:"Frontiers in Genetics",v:"13, 869073",u:"https://doi.org/10.3389/fgene.2022.869073",k:["fish"]},
-{y:2022,a:"Souza, F.H.D., Sassi, F.D.M., Ferreira, P.H., Bertollo, L.A., Ezaz, T., Liehr, T., PEREZ, M.F. & Cioffi, M.B.",t:"Integrating Cytogenetics and Population Genomics: Allopatry and Neo-Sex Chromosomes May Have Shaped the Genetic Divergence in the Erythrinus erythrinus Species Complex (Teleostei, Characiformes)",j:"Biology",v:"11(2), 315",u:"https://www.mdpi.com/2079-7737/11/2/315",k:["fish"]},
-{y:2022,a:"PEREZ, M.F., Bonatelli, I.A.S., Romeiro-Brito, M., Franco, F.F., Taylor, N.P., Zappi, D.C. & Moraes, E.M.",t:"Coalescent-based species delimitation meets deep learning: Insights from a highly fragmented cactus system",j:"Molecular Ecology Resources",v:"22(3), 1016–1028",u:"https://doi.org/10.1111/1755-0998.13534",k:["ml","plants"]},
-{y:2021,a:"Sember, A., Nguyen, P., PEREZ, M.F., Altmanová, M., Ráb, P. & de Bello Cioffi, M.",t:"Multiple sex chromosomes in teleost fishes from a cytogenetic perspective: state of the art and future challenges",j:"Philosophical Transactions of the Royal Society B",v:"376, 20200098",u:"https://royalsocietypublishing.org/doi/10.1098/rstb.2020.0098",k:["fish"]},
-{y:2021,a:"Fegies, A.C.F., Carmignotto, A.P., PEREZ, M.F., Guilardi, M.D. & Lessinger, A.C.",t:"Molecular phylogeny of Cryptonanus (Didelphidae: Thylamyini): evidence for a recent and complex diversification in South American open biomes",j:"Molecular Phylogenetics and Evolution",v:"162, 107213",u:"https://www.sciencedirect.com/science/article/abs/pii/S1055790321001469",k:[]},
-{y:2021,a:"Sassi, F.M.C., PEREZ, M.F., Oliveira, V., Deon, D.A., Souza, F., Ferreira, P., Oliveira, E., Hatanaka, T., Liehr, T., Bertollo, L.A.C. & de Bello Cioffi, M.",t:"High genetic diversity despite conserved karyotype organization in the giant trahiras from genus Hoplias (Characiformes, Erythrinidae)",j:"Genes",v:"12, 252",u:"https://www.mdpi.com/2073-4425/12/2/252",k:["fish"]},
+{y:2026,a:"PEREZ, M.F., Zhukova, A., Doig, R., Gascuel, O. & Colijn, C.",t:"Machine learning methods to decipher the evolutionary dynamics of microbial pathogens",j:"Trends in Microbiology",v:"",u:"https://scholar.google.com/citations?view_op=view_citation&hl=en&user=b0vBInIAAAAJ&sortby=pubdate&citation_for_view=b0vBInIAAAAJ:bEWYMUwI8FkC",k:["ml"]},
+{y:2026,a:"PEREZ, M.F., Riina, R., Faircloth, B.C., Cioffi, M.B. & Sanmartín, I.",t:"Integrative taxonomy using traits and genomic data for species delimitation with deep learning",j:"Systematic Biology",v:"syag084",u:"https://doi.org/10.1093/sysbio/syag084",k:["ml", "plants"],d:"10.1093/sysbio/syag084"},
+{y:2026,a:"Sassi, F.M.C., de Souza, F.H.S., PEREZ, M.F., Shams, F., Ezaz, T., Deon, G.A., Liehr, T., Xu, L. & Cioffi, M.B.",t:"Rapid turnover of sex chromosomes is associated with speciation in Neotropical armored catfish Harttia (Siluriformes, Loricariidae)",j:"Biology Direct",v:"21(1), 211",u:"https://scholar.google.com/citations?view_op=view_citation&hl=en&user=b0vBInIAAAAJ&sortby=pubdate&citation_for_view=b0vBInIAAAAJ:r0BpntZqJG4C",k:["fish"]},
+{y:2026,a:"Eneli, A.A., Siu, P.C., PEREZ, M.F., Burt, A., Fumagalli, M. & Mathieson, S.",t:"On the use of generative models for demographic inference in malaria vectors from genomic data",j:"G3: Genes, Genomes, Genetics",v:"16(7), jkag114",u:"https://doi.org/10.1093/g3journal/jkag114",k:["ml"],d:"10.1093/g3journal/jkag114"},
+{y:2025,a:"PEREZ, M.F. & Gascuel, O.",t:"PhyloCNN: Improving tree representation and neural network architecture for deep learning from trees in phylodynamics and diversification studies",j:"Systematic Biology",v:"syaf082",u:"https://doi.org/10.1093/sysbio/syaf082",k:["ml"],d:"10.1093/sysbio/syaf082"},
+{y:2025,a:"Padilla-Iglesias, C., Xue, Z., Leonardi, M., PEREZ, M.F., Paijmans, J.L.A., … & Manica, A.",t:"Pan-African model explains Homo sapiens genetic and morphological evolution",j:"bioRxiv",v:"2025.05.22.655514",u:"https://doi.org/10.1101/2025.05.22.655514",k:[],pre:true,note:"accepted in Nature",d:"10.1101/2025.05.22.655514"},
+{y:2025,a:"Crilly, A., Malivert, A., Jørgensen, A.C.S., Heaney, C.E., Vera Gonzalez, G.I., Ghosh, M., … PEREZ, M.F. & Li, Z.",t:"Ten simple rules for navigating AI in science",j:"PLoS Computational Biology",v:"21(7), e1013259",u:"https://doi.org/10.1371/journal.pcbi.1013259",k:["ml"],d:"10.1371/journal.pcbi.1013259"},
+{y:2024,a:"Rincón Barrado, M., PEREZ, M.F., Villaverde, T., García-Verdugo, C., Caujapé-Castells, J., Riina, R. & Sanmartín, I.",t:"Phylogenomics and phylogeographic model testing using convolutional neural networks reveal a history of recent admixture in the Canarian Kleinia neriifolia",j:"Molecular Ecology",v:"33(21), e17537",u:"https://doi.org/10.1111/mec.17537",k:["ml", "plants"],d:"10.1111/mec.17537"},
+{y:2024,a:"Souza, F.H., PEREZ, M.F., Ferreira, P.H., Bertollo, L.A., Ezaz, T., Charlesworth, D. & Cioffi, M.B.",t:"Multiple karyotype differences between populations of the Hoplias malabaricus (Teleostei; Characiformes), a species complex in the gray area of the speciation process",j:"Heredity",v:"133(4), 216–226",u:"https://doi.org/10.1038/s41437-024-00705-1",k:["fish"],d:"10.1038/s41437-024-00705-1"},
+{y:2024,a:"Rincón Barrado, M., Villaverde, T., PEREZ, M.F., Sanmartín, I. & Riina, R.",t:"The sweet tabaiba or there and back again: phylogeographic history of the Macaronesian Euphorbia balsamifera",j:"Annals of Botany",v:"mcae001",u:"https://doi.org/10.1093/aob/mcae001",k:["plants"],d:"10.1093/aob/mcae001"},
+{y:2023,a:"Lauterbur, M.E., Cavassim, M.I.A., Gladstein, A.L., Gower, G., Pope, N.S., … PEREZ, M.F., … Gronau, I. (stdpopsim Consortium)",t:"Expanding the stdpopsim species catalog, and lessons learned for realistic genome simulations",j:"eLife",v:"12, RP84874",u:"https://elifesciences.org/reviewed-preprints/84874",k:[],d:"10.7554/eLife.84874"},
+{y:2023,a:"Romeiro-Brito, M., Khan, G., PEREZ, M.F., Zappi, D.C., Taylor, N.P., Olsthoorn, G., Franco, F.F. & Moraes, E.M.",t:"Revisiting phylogeny, systematics, and biogeography of a Pleistocene radiation",j:"American Journal of Botany",v:"e16134",u:"https://doi.org/10.1002/ajb2.16134",k:["plants"],d:"10.1002/ajb2.16134"},
+{y:2023,a:"Machado, C.B. & PEREZ, M.F.",t:"Phylogeography for Neotropical Species Conservation: Lineages Through Time and Space",j:"In: Galetti Jr., P.M. (ed.) Conservation Genetics in the Neotropics. Springer, Cham",v:"",u:"https://doi.org/10.1007/978-3-031-34854-9_6",k:["chapter"],d:"10.1007/978-3-031-34854-9_6"},
+{y:2023,a:"PEREZ, M.F., Toma, G.A., Souza, F.H.S., Ferreira, P.N., Ráb, P. & Cioffi, M.B.",t:"Integrating Genomic and Cytogenetic Data to Study the Evolutionary History of Arapaimas and Arowanas in the Neotropics",j:"In: Galetti Jr., P.M. (ed.) Conservation Genetics in the Neotropics. Springer, Cham",v:"",u:"https://doi.org/10.1007/978-3-031-34854-9_21",k:["chapter", "fish"],d:"10.1007/978-3-031-34854-9_21"},
+{y:2022,a:"Kirschner, P., PEREZ, M.F., Záveská, E., Sanmartín, I., Marquer, L., Schlick-Steiner, B., Alvarez, N., the STEPPE Consortium, Steiner, F.M. & Schönswetter, P.",t:"Congruent evolutionary responses of European steppe biota to late Quaternary climate change: insights from convolutional neural network based demographic modeling",j:"Nature Communications",v:"13, 1921",u:"https://www.nature.com/articles/s41467-022-29267-8",k:["ml", "plants"],d:"10.1038/s41467-022-29267-8"},
+{y:2022,a:"Ferreira, P.H., Souza, F.H.D., Moraes, R.L.R., PEREZ, M.F., Sassi, F.D.M., Viana, P.F., Feldberg, E., Ezaz, T., Liehr, T., Bertollo, L.A. & Cioffi, M.B.",t:"The genetic differentiation of Pyrrhulina (Teleostei, Characiformes) species is likely influenced by both geographical distribution and chromosomal rearrangements",j:"Frontiers in Genetics",v:"13, 869073",u:"https://doi.org/10.3389/fgene.2022.869073",k:["fish"],d:"10.3389/fgene.2022.869073"},
+{y:2022,a:"Souza, F.H.D., Sassi, F.D.M., Ferreira, P.H., Bertollo, L.A., Ezaz, T., Liehr, T., PEREZ, M.F. & Cioffi, M.B.",t:"Integrating Cytogenetics and Population Genomics: Allopatry and Neo-Sex Chromosomes May Have Shaped the Genetic Divergence in the Erythrinus erythrinus Species Complex (Teleostei, Characiformes)",j:"Biology",v:"11(2), 315",u:"https://www.mdpi.com/2079-7737/11/2/315",k:["fish"],d:"10.3390/biology11020315"},
+{y:2022,a:"PEREZ, M.F., Bonatelli, I.A.S., Romeiro-Brito, M., Franco, F.F., Taylor, N.P., Zappi, D.C. & Moraes, E.M.",t:"Coalescent-based species delimitation meets deep learning: Insights from a highly fragmented cactus system",j:"Molecular Ecology Resources",v:"22(3), 1016–1028",u:"https://doi.org/10.1111/1755-0998.13534",k:["ml", "plants"],d:"10.1111/1755-0998.13534"},
+{y:2021,a:"Sember, A., Nguyen, P., PEREZ, M.F., Altmanová, M., Ráb, P. & de Bello Cioffi, M.",t:"Multiple sex chromosomes in teleost fishes from a cytogenetic perspective: state of the art and future challenges",j:"Philosophical Transactions of the Royal Society B",v:"376, 20200098",u:"https://royalsocietypublishing.org/doi/10.1098/rstb.2020.0098",k:["fish"],d:"10.1098/rstb.2020.0098"},
+{y:2021,a:"Fegies, A.C.F., Carmignotto, A.P., PEREZ, M.F., Guilardi, M.D. & Lessinger, A.C.",t:"Molecular phylogeny of Cryptonanus (Didelphidae: Thylamyini): evidence for a recent and complex diversification in South American open biomes",j:"Molecular Phylogenetics and Evolution",v:"162, 107213",u:"https://www.sciencedirect.com/science/article/abs/pii/S1055790321001469",k:[],d:"10.1016/j.ympev.2021.107213"},
+{y:2021,a:"Sassi, F.M.C., PEREZ, M.F., Oliveira, V., Deon, D.A., Souza, F., Ferreira, P., Oliveira, E., Hatanaka, T., Liehr, T., Bertollo, L.A.C. & de Bello Cioffi, M.",t:"High genetic diversity despite conserved karyotype organization in the giant trahiras from genus Hoplias (Characiformes, Erythrinidae)",j:"Genes",v:"12, 252",u:"https://www.mdpi.com/2073-4425/12/2/252",k:["fish"],d:"10.3390/genes12020252"},
 {y:2021,a:"Sassi, F.M.C., PEREZ, M.F., Silva, M.A., Kavalco, K.F. & Pasa, R.",t:"Can geometric morphometrics work for species clusterization on the armored catfish Hypostomus (Siluriformes, Loricariidae)?",j:"Biodiversity Journal",v:"12(4), 147–153",u:"http://www.biodiversityjournal.com/pdf/12%281%29_147-153.pdf",k:["fish"]},
-{y:2020,a:"Oliveira, E.A., Sassi, F.M.C., PEREZ, M.F., Bertollo, L.A.C., Ráb, P., Ezaz, T., Hatanaka, T., Viana, P.F., Feldberg, E., Oliveira, E.H.C. & Cioffi, M.B.",t:"Comparative cytogenetic survey of the giant bonytongue Arapaima fish (Osteoglossiformes: Arapaimidae), across different Amazonian and Tocantins/Araguaia River basins",j:"Neotropical Ichthyology",v:"18(4), e200055",u:"https://www.scielo.br/scielo.php?script=sci_arttext&pid=S1679-62252020000400201",k:["fish"]},
-{y:2020,a:"Oliveira, E.A., PEREZ, M.F., Bertollo, L.A.C., Gestich, C.C., Ráb, P., Ezaz, T., Souza, F.H.S., Viana, P., Feldberg, E., Oliveira, E.H.C. & Cioffi, M.B.",t:"Historical demography and climate driven distributional changes in a widespread Neotropical freshwater species with high economic importance",j:"Ecography",v:"43, 1291–1304",u:"https://doi.org/10.1111/ecog.04874",k:["ml","fish"]},
-{y:2019,a:"Souza, F.H.S., PEREZ, M.F., Bertollo, L.A.C., Oliveira, E.A., Lavoué, S., Gestich, C.C., Ráb, P., Ezaz, T., Liehr, T., Viana, P.F., Feldberg, E. & Cioffi, M.B.",t:"Interspecific Genetic Differences and Historical Demography in South American Arowanas (Osteoglossiformes, Osteoglossidae, Osteoglossum)",j:"Genes",v:"10, 693",u:"https://www.mdpi.com/2073-4425/10/9/693",k:["fish"]},
-{y:2019,a:"Cioffi, M.B., Ráb, P., Ezaz, T., Bertollo, L.A.C., Lavoué, S., Oliveira, E.A., Sember, A., Molina, W.F., Souza, F.H.S., Majtánová, Z., Liehr, T., Al-Rikabi, A.B.H., Yano, C.F., Viana, P., Feldberg, E., Unmack, P., Hatanaka, T., Tanomtong, A. & PEREZ, M.F.",t:"Deciphering the Evolutionary History of Arowana Fishes (Teleostei, Osteoglossiformes, Osteoglossidae): Insight from Comparative Cytogenomics",j:"International Journal of Molecular Sciences",v:"20, 4296",u:"https://www.mdpi.com/1422-0067/20/17/4296",k:["fish"],senior:true},
-{y:2019,a:"Souza, A.S.D., Dias-Júnior, E.A., PEREZ, M.F., Cioffi, M.D.B., Bertollo, L.A.C., Garcia-Machado, E., Valinotto, M.N.S., Galetti, P.M. & Molina, W.F.",t:"Phylogeography and historical demography of two sympatric Atlantic snappers: Lutjanus analis and L. jocu",j:"Frontiers in Marine Science",v:"6, 545",u:"https://doi.org/10.3389/fmars.2019.00545",k:["fish"]},
-{y:2018,a:"PEREZ, M.F., Franco, F.F., Bombonato, J.R., Bonatelli, I.A.S., Khan, G., Romeiro-Brito, M., Fegies, A.C., Ribeiro, P.M., Silva, G.A.R. & Moraes, E.M.",t:"Assessing population structure in face of isolation by distance: are we neglecting the problem?",j:"Diversity and Distributions",v:"24, 1883–1889",u:"https://doi.org/10.1111/ddi.12816",k:[]},
-{y:2018,a:"Khan, G., Ribeiro, P.M., Bonatelli, I.A.S., PEREZ, M.F., Franco, F.F. & Moraes, E.M.",t:"Weak population structure and no genetic erosion in Pilosocereus aureispinus: a microendemic and threatened cactus species from eastern Brazil",j:"PLoS ONE",v:"13(4), e0195475",u:"https://doi.org/10.1371/journal.pone.0195475",k:["plants"]},
-{y:2017,a:"Franco, F.F., Jojima, C.L., PEREZ, M.F., Zappi, D.C., Taylor, N. & Moraes, E.M.",t:"The xeric side of the Brazilian Atlantic Forest: the forces shaping phylogeographic structure of cacti",j:"Ecology and Evolution",v:"7, 9281–9293",u:"https://doi.org/10.1002/ece3.3458",k:["plants"]},
-{y:2017,a:"Khan, G., Godoy, M.O., Franco, F.F., PEREZ, M.F., Taylor, N.P., Zappi, D.C., Machado, M.C. & Moraes, E.M.",t:"Extreme population subdivision or cryptic speciation in the cactus Pilosocereus jauruensis? A taxonomic challenge posed by a naturally fragmented system",j:"Systematics and Biodiversity",v:"16(2), 188–199",u:"https://doi.org/10.1080/14772000.2017.1359215",k:["plants"]},
-{y:2017,a:"Miño, C.I., Avelar, L.H., Silva, F.M., PEREZ, M.F., Menezes, L.F. & Del Lama, S.N.",t:"Genetic differentiation and historical demography of wood stork populations in Brazilian wetlands: Implications for the conservation of the species and associated ecosystems",j:"Aquatic Conservation: Marine and Freshwater Ecosystems",v:"27, 1313–1324",u:"https://doi.org/10.1002/aqc.2791",k:[]},
-{y:2016,a:"PEREZ, M.F., Bonatelli, I.A.S., Moraes, E.M. & Carstens, B.C.",t:"Model-based analysis supports interglacial refugia over long dispersal events in the diversification of two South American cactus species",j:"Heredity",v:"116, 550–557",u:"https://www.nature.com/articles/hdy201617",k:["plants"]},
+{y:2020,a:"Oliveira, E.A., Sassi, F.M.C., PEREZ, M.F., Bertollo, L.A.C., Ráb, P., Ezaz, T., Hatanaka, T., Viana, P.F., Feldberg, E., Oliveira, E.H.C. & Cioffi, M.B.",t:"Comparative cytogenetic survey of the giant bonytongue Arapaima fish (Osteoglossiformes: Arapaimidae), across different Amazonian and Tocantins/Araguaia River basins",j:"Neotropical Ichthyology",v:"18(4), e200055",u:"https://www.scielo.br/scielo.php?script=sci_arttext&pid=S1679-62252020000400201",k:["fish"],d:"10.1590/1982-0224-2020-0055"},
+{y:2020,a:"Oliveira, E.A., PEREZ, M.F., Bertollo, L.A.C., Gestich, C.C., Ráb, P., Ezaz, T., Souza, F.H.S., Viana, P., Feldberg, E., Oliveira, E.H.C. & Cioffi, M.B.",t:"Historical demography and climate driven distributional changes in a widespread Neotropical freshwater species with high economic importance",j:"Ecography",v:"43, 1291–1304",u:"https://doi.org/10.1111/ecog.04874",k:["ml", "fish"],d:"10.1111/ecog.04874"},
+{y:2019,a:"Souza, F.H.S., PEREZ, M.F., Bertollo, L.A.C., Oliveira, E.A., Lavoué, S., Gestich, C.C., Ráb, P., Ezaz, T., Liehr, T., Viana, P.F., Feldberg, E. & Cioffi, M.B.",t:"Interspecific Genetic Differences and Historical Demography in South American Arowanas (Osteoglossiformes, Osteoglossidae, Osteoglossum)",j:"Genes",v:"10, 693",u:"https://www.mdpi.com/2073-4425/10/9/693",k:["fish"],d:"10.3390/genes10090693"},
+{y:2019,a:"Cioffi, M.B., Ráb, P., Ezaz, T., Bertollo, L.A.C., Lavoué, S., Oliveira, E.A., Sember, A., Molina, W.F., Souza, F.H.S., Majtánová, Z., Liehr, T., Al-Rikabi, A.B.H., Yano, C.F., Viana, P., Feldberg, E., Unmack, P., Hatanaka, T., Tanomtong, A. & PEREZ, M.F.",t:"Deciphering the Evolutionary History of Arowana Fishes (Teleostei, Osteoglossiformes, Osteoglossidae): Insight from Comparative Cytogenomics",j:"International Journal of Molecular Sciences",v:"20, 4296",u:"https://www.mdpi.com/1422-0067/20/17/4296",k:["fish"],senior:true,d:"10.3390/ijms20174296"},
+{y:2019,a:"Souza, A.S.D., Dias-Júnior, E.A., PEREZ, M.F., Cioffi, M.D.B., Bertollo, L.A.C., Garcia-Machado, E., Valinotto, M.N.S., Galetti, P.M. & Molina, W.F.",t:"Phylogeography and historical demography of two sympatric Atlantic snappers: Lutjanus analis and L. jocu",j:"Frontiers in Marine Science",v:"6, 545",u:"https://doi.org/10.3389/fmars.2019.00545",k:["fish"],d:"10.3389/fmars.2019.00545"},
+{y:2018,a:"PEREZ, M.F., Franco, F.F., Bombonato, J.R., Bonatelli, I.A.S., Khan, G., Romeiro-Brito, M., Fegies, A.C., Ribeiro, P.M., Silva, G.A.R. & Moraes, E.M.",t:"Assessing population structure in face of isolation by distance: are we neglecting the problem?",j:"Diversity and Distributions",v:"24, 1883–1889",u:"https://doi.org/10.1111/ddi.12816",k:[],d:"10.1111/ddi.12816"},
+{y:2018,a:"Khan, G., Ribeiro, P.M., Bonatelli, I.A.S., PEREZ, M.F., Franco, F.F. & Moraes, E.M.",t:"Weak population structure and no genetic erosion in Pilosocereus aureispinus: a microendemic and threatened cactus species from eastern Brazil",j:"PLoS ONE",v:"13(4), e0195475",u:"https://doi.org/10.1371/journal.pone.0195475",k:["plants"],d:"10.1371/journal.pone.0195475"},
+{y:2017,a:"Franco, F.F., Jojima, C.L., PEREZ, M.F., Zappi, D.C., Taylor, N. & Moraes, E.M.",t:"The xeric side of the Brazilian Atlantic Forest: the forces shaping phylogeographic structure of cacti",j:"Ecology and Evolution",v:"7, 9281–9293",u:"https://doi.org/10.1002/ece3.3458",k:["plants"],d:"10.1002/ece3.3458"},
+{y:2017,a:"Khan, G., Godoy, M.O., Franco, F.F., PEREZ, M.F., Taylor, N.P., Zappi, D.C., Machado, M.C. & Moraes, E.M.",t:"Extreme population subdivision or cryptic speciation in the cactus Pilosocereus jauruensis? A taxonomic challenge posed by a naturally fragmented system",j:"Systematics and Biodiversity",v:"16(2), 188–199",u:"https://doi.org/10.1080/14772000.2017.1359215",k:["plants"],d:"10.1080/14772000.2017.1359215"},
+{y:2017,a:"Miño, C.I., Avelar, L.H., Silva, F.M., PEREZ, M.F., Menezes, L.F. & Del Lama, S.N.",t:"Genetic differentiation and historical demography of wood stork populations in Brazilian wetlands: Implications for the conservation of the species and associated ecosystems",j:"Aquatic Conservation: Marine and Freshwater Ecosystems",v:"27, 1313–1324",u:"https://doi.org/10.1002/aqc.2791",k:[],d:"10.1002/aqc.2791"},
+{y:2016,a:"PEREZ, M.F., Bonatelli, I.A.S., Moraes, E.M. & Carstens, B.C.",t:"Model-based analysis supports interglacial refugia over long dispersal events in the diversification of two South American cactus species",j:"Heredity",v:"116, 550–557",u:"https://www.nature.com/articles/hdy201617",k:["plants"],d:"10.1038/hdy.2016.17"},
 {y:2016,a:"PEREZ, M.F., Carstens, B.C., Rodrigues, G.L. & Moraes, E.M.",t:"Anonymous nuclear markers reveal taxonomical incongruences and long-term disjunction in a cactus species complex with continental-island distribution in South America",j:"Molecular Phylogenetics and Evolution",v:"95, 11–19",u:"https://www.sciencedirect.com/science/article/pii/S1055790315003450",k:["plants"]},
 {y:2016,a:"PEREZ, M.F., Carstens, B.C., Rodrigues, G.L. & Moraes, E.M.",t:"Anonymous nuclear markers data supporting species tree phylogeny and divergence time estimates in a cactus species complex in South America",j:"Data in Brief",v:"6, 456–460",u:"https://www.sciencedirect.com/science/article/pii/S2352340915003571",k:["plants"]},
-{y:2015,a:"Peres, E.A., Sobral-Souza, T., PEREZ, M.F., Bonatelli, I.A., Silva, D.P., Silva, M.J. & Solferini, V.N.",t:"Pleistocene niche stability and lineages diversification in the subtropical spider Araneus omnicolor (Araneidae)",j:"PLoS ONE",v:"10, e0121543",u:"https://doi.org/10.1371/journal.pone.0121543",k:[]},
-{y:2015,a:"Garrick, R.C., Bonatelli, I.A., Hyseni, C., Morales-Garcia, A.E., Pelletier, T.A., PEREZ, M.F., Rice, E., Satler, J.D., Symula, R.E., Thomé, M.T.C. & Carstens, B.C.",t:"The evolution of phylogeographic datasets",j:"Molecular Ecology",v:"25, 1164–1171",u:"https://doi.org/10.1111/mec.13108",k:[]},
-{y:2014,a:"Bonatelli, I.A.S., PEREZ, M.F., Peterson, A.T., Taylor, N.P., Zappi, D.C., Machado, M.C., Koch, I., Pires, A.H.C. & Moraes, E.M.",t:"Interglacial microrefugia and diversification of a cactus species complex: phylogeography and palaeodistributional reconstructions for Pilosocereus aurisetus and allies",j:"Molecular Ecology",v:"23, 3044–3063",u:"https://doi.org/10.1111/mec.12780",k:["plants"]},
-{y:2012,a:"Moraes, E.M., PEREZ, M.F., Téo, M.F., Zappi, D.C., Taylor, N.P. & Machado, M.C.",t:"Cross-species amplification of microsatellites reveals incongruence in the molecular variation and taxonomic limits of the Pilosocereus aurisetus group (Cactaceae)",j:"Genetica",v:"140, 277–285",u:"https://doi.org/10.1007/s10709-012-9678-1",k:["plants"]},
-{y:2011,a:"PEREZ, M.F., Téo, M.F., Zappi, D.C., Taylor, N.P. & Moraes, E.M.",t:"Isolation, characterization, and cross-species amplification of polymorphic microsatellite markers for Pilosocereus machrisii (Cactaceae)",j:"American Journal of Botany",v:"98, e204–e206",u:"https://doi.org/10.3732/ajb.1100033",k:["plants"]}
+{y:2015,a:"Peres, E.A., Sobral-Souza, T., PEREZ, M.F., Bonatelli, I.A., Silva, D.P., Silva, M.J. & Solferini, V.N.",t:"Pleistocene niche stability and lineages diversification in the subtropical spider Araneus omnicolor (Araneidae)",j:"PLoS ONE",v:"10, e0121543",u:"https://doi.org/10.1371/journal.pone.0121543",k:[],d:"10.1371/journal.pone.0121543"},
+{y:2015,a:"Garrick, R.C., Bonatelli, I.A., Hyseni, C., Morales-Garcia, A.E., Pelletier, T.A., PEREZ, M.F., Rice, E., Satler, J.D., Symula, R.E., Thomé, M.T.C. & Carstens, B.C.",t:"The evolution of phylogeographic datasets",j:"Molecular Ecology",v:"25, 1164–1171",u:"https://doi.org/10.1111/mec.13108",k:[],d:"10.1111/mec.13108"},
+{y:2014,a:"Bonatelli, I.A.S., PEREZ, M.F., Peterson, A.T., Taylor, N.P., Zappi, D.C., Machado, M.C., Koch, I., Pires, A.H.C. & Moraes, E.M.",t:"Interglacial microrefugia and diversification of a cactus species complex: phylogeography and palaeodistributional reconstructions for Pilosocereus aurisetus and allies",j:"Molecular Ecology",v:"23, 3044–3063",u:"https://doi.org/10.1111/mec.12780",k:["plants"],d:"10.1111/mec.12780"},
+{y:2012,a:"Moraes, E.M., PEREZ, M.F., Téo, M.F., Zappi, D.C., Taylor, N.P. & Machado, M.C.",t:"Cross-species amplification of microsatellites reveals incongruence in the molecular variation and taxonomic limits of the Pilosocereus aurisetus group (Cactaceae)",j:"Genetica",v:"140, 277–285",u:"https://doi.org/10.1007/s10709-012-9678-1",k:["plants"],d:"10.1007/s10709-012-9678-1"},
+{y:2011,a:"PEREZ, M.F., Téo, M.F., Zappi, D.C., Taylor, N.P. & Moraes, E.M.",t:"Isolation, characterization, and cross-species amplification of polymorphic microsatellite markers for Pilosocereus machrisii (Cactaceae)",j:"American Journal of Botany",v:"98, e204–e206",u:"https://doi.org/10.3732/ajb.1100033",k:["plants"],d:"10.3732/ajb.1100033"}
 ];
 
 const list=document.getElementById('publist');
@@ -742,7 +1002,9 @@ function render(f){
   list.innerHTML=rows.map((p,i)=>`<li class="pub${i>=SHOW?' extra':''}">
     <div class="yr${p.y>=2024?' new':''}">${p.y}</div>
     <div><h3><a href="${esc(p.u)}" target="_blank" rel="noopener">${esc(p.t)}</a></h3>
-    <div class="meta">${authors(p.a)}<br><i>${esc(p.j)}</i>${p.v?' · '+esc(p.v):''}${p.pre?'<span class="tag">preprint</span>':''}${p.k.includes('chapter')?'<span class="tag">book chapter</span>':''}${/^PEREZ/.test(p.a)?'<span class="lead">lead</span>':''}${p.senior?'<span class="lead">senior</span>':''}</div></div></li>`).join('');
+    <div class="meta">${authors(p.a)}<br><i>${esc(p.j)}</i>${p.v?' · '+esc(p.v):''}${p.pre?'<span class="tag">preprint</span>':''}${p.note?'<span class="lead">'+esc(p.note)+'</span>':''}${p.k.includes('chapter')?'<span class="tag">book chapter</span>':''}${/^PEREZ/.test(p.a)?'<span class="lead">lead</span>':''}${p.senior?'<span class="lead">senior</span>':''}</div></div>
+    <div class="alt">${p.d?`<div class="altmetric-embed" data-badge-type="donut" data-badge-popover="left" data-hide-no-mentions="true" data-doi="${esc(p.d)}"></div>`:`<div class="altmetric-embed" data-badge-type="donut" data-badge-popover="left" data-hide-no-mentions="true" data-uri="${esc(p.u)}"></div>`}</div></li>`).join('');
+  if(window._altmetric_embed_init)window._altmetric_embed_init();
   const btn=document.getElementById('showall');
   btn.hidden=rows.length<=SHOW;
   list.classList.add('collapsed');btn.textContent='Show all works';
@@ -760,6 +1022,21 @@ document.getElementById('showall').addEventListener('click',e=>{
 render('all');
 
 /* ---------- copy email ---------- */
+/* ---------- photo carousel ---------- */
+(function(){
+  const car=document.getElementById('rjbcar');if(!car)return;
+  const track=car.querySelector('.track'),slides=[...car.querySelectorAll('.slide')],dots=document.getElementById('cardots'),count=document.getElementById('carcount');
+  let i=0;
+  slides.forEach((s,k)=>{const b=document.createElement('button');b.type='button';b.setAttribute('role','tab');b.setAttribute('aria-label','Photo '+(k+1));b.addEventListener('click',()=>go(k));dots.appendChild(b)});
+  function go(n){i=Math.max(0,Math.min(slides.length-1,n));track.scrollTo({left:slides[i].offsetLeft-track.offsetLeft,behavior:'smooth'});mark()}
+  function mark(){[...dots.children].forEach((d,k)=>d.setAttribute('aria-selected',k===i?'true':'false'));if(count)count.textContent=(i+1)+' / '+slides.length}
+  document.getElementById('carprev').addEventListener('click',()=>go(i-1));
+  document.getElementById('carnext').addEventListener('click',()=>go(i+1));
+  car.addEventListener('keydown',e=>{if(e.key==='ArrowLeft')go(i-1);if(e.key==='ArrowRight')go(i+1)});
+  car.tabIndex=0;
+  let st;track.addEventListener('scroll',()=>{clearTimeout(st);st=setTimeout(()=>{const x=track.scrollLeft+track.offsetLeft;let best=0,bd=1e9;slides.forEach((s,k)=>{const d=Math.abs(s.offsetLeft-x);if(d<bd){bd=d;best=k}});i=best;mark()},80)});
+  mark();
+})();
 document.getElementById('copybtn').addEventListener('click',async e=>{
   const t=document.getElementById('email').textContent.trim();
   try{await navigator.clipboard.writeText(t);e.target.textContent='Copied';}
@@ -775,15 +1052,21 @@ const so=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){navs.f
 document.querySelectorAll('main section[id]').forEach(s=>so.observe(s));
 
 
-/* ---------- views: home / people ---------- */
-const views={home:document.getElementById('view-home'),people:document.getElementById('view-people')};
+/* ---------- views: home / research / people ---------- */
+const views={home:document.getElementById('view-home'),research:document.getElementById('view-research'),people:document.getElementById('view-people')};
+function viewOf(h){
+  if(h==='people'||h==='members')return 'people';
+  if(h==='research'||h.startsWith('research-'))return 'research';
+  return 'home';
+}
 function route(){
   const h=(location.hash||'#top').slice(1);
-  const v=h==='people'||h==='route'||h==='members'?'people':'home';
+  const v=viewOf(h);
   for(const k in views)views[k].hidden=k!==v;
-  navs.forEach(a=>a.setAttribute('aria-current',a.dataset.view===v&&(v==='people'||a.getAttribute('href')==='#'+h)?'true':'false'));
-  if(v==='people'){const t=document.getElementById(h==='people'?'top':h);if(t)t.scrollIntoView({block:'start'});if(h==='people')scrollTo({top:0});}
-  else{const t=document.getElementById(h);if(t&&h!=='top')t.scrollIntoView({block:'start'});else if(h==='top')scrollTo({top:0});}
+  navs.forEach(a=>a.setAttribute('aria-current',(a.dataset.view===v&&(v!=='home'||a.getAttribute('href')==='#'+h))?'true':'false'));
+  const top=(h==='top'||h==='people'||h==='research');
+  if(top){scrollTo({top:0});return}
+  const t=document.getElementById(h);if(t)t.scrollIntoView({block:'start'});
 }
 addEventListener('hashchange',route);
 route();
